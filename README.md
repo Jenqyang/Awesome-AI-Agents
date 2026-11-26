@@ -336,6 +336,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [llm-budget](https://github.com/Mattbusel/llm-budget) - MIT Rust library for per-agent and shared fleet budget accounting, estimated pre-call reservations, usage settlement, kill flags and model-tier fallback signals. ![GitHub Repo stars](https://img.shields.io/github/stars/Mattbusel/llm-budget?style=social)
 - [SearchPlus](https://github.com/Explor3Universe/SearchPlus) - Agent Skill that guides deep web research through refutation searches and primary-source checks, and labels what it could not verify; installs in Claude Code, Codex, Gemini CLI and other agents. ![GitHub Repo stars](https://img.shields.io/github/stars/Explor3Universe/SearchPlus?style=social)
 - [Folio Wiki](https://github.com/evergreen-it-dev/folio) - MIT-licensed, self-hosted team wiki whose pages are Markdown files in Git, with a built-in MCP server that lets agents search, read and edit pages, data tables and whiteboards. ![GitHub Repo stars](https://img.shields.io/github/stars/evergreen-it-dev/folio?style=social)
+- [busyyaks](https://github.com/robertziel/busyyaks) - Apache-2.0 self-hosted kanban board that starts Claude Code and Hermes sessions in tmux as a lead and its workers; agents move cards over the board's MCP server through review gates that wait for green CI and the operator's approval. ![GitHub Repo stars](https://img.shields.io/github/stars/robertziel/busyyaks?style=social)
 
 ## Frameworks
 
