@@ -328,6 +328,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [BotVow](https://github.com/Santiago1971/botvow) - Open, tamper-evident log of what two bots agreed, co-signed with Ed25519 and verifiable by anyone with public keys; a chain can travel as A2A task metadata or be checked by an MCP tool. ![GitHub Repo stars](https://img.shields.io/github/stars/Santiago1971/botvow?style=social)
 - [llm-budget](https://github.com/Mattbusel/llm-budget) - MIT Rust library for per-agent and shared fleet budget accounting, estimated pre-call reservations, usage settlement, kill flags and model-tier fallback signals. ![GitHub Repo stars](https://img.shields.io/github/stars/Mattbusel/llm-budget?style=social)
 - [SearchPlus](https://github.com/Explor3Universe/SearchPlus) - Agent Skill that guides deep web research through refutation searches and primary-source checks, and labels what it could not verify; installs in Claude Code, Codex, Gemini CLI and other agents. ![GitHub Repo stars](https://img.shields.io/github/stars/Explor3Universe/SearchPlus?style=social)
+- [orno](https://github.com/DoctorMozg/orno) - Rust CLI and GitHub Action that runs LLM agent loops in CI under a YAML contract (max iterations, allowed tools, mutation and network limits, token and tool-call budgets), stops the agent on a breach, and records every LLM call for exact replay. AGPL-3.0. ![GitHub Repo stars](https://img.shields.io/github/stars/DoctorMozg/orno?style=social)
 
 ## Frameworks
 
