@@ -336,6 +336,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [llm-budget](https://github.com/Mattbusel/llm-budget) - MIT Rust library for per-agent and shared fleet budget accounting, estimated pre-call reservations, usage settlement, kill flags and model-tier fallback signals. ![GitHub Repo stars](https://img.shields.io/github/stars/Mattbusel/llm-budget?style=social)
 - [SearchPlus](https://github.com/Explor3Universe/SearchPlus) - Agent Skill that guides deep web research through refutation searches and primary-source checks, and labels what it could not verify; installs in Claude Code, Codex, Gemini CLI and other agents. ![GitHub Repo stars](https://img.shields.io/github/stars/Explor3Universe/SearchPlus?style=social)
 - [Folio Wiki](https://github.com/evergreen-it-dev/folio) - MIT-licensed, self-hosted team wiki whose pages are Markdown files in Git, with a built-in MCP server that lets agents search, read and edit pages, data tables and whiteboards. ![GitHub Repo stars](https://img.shields.io/github/stars/evergreen-it-dev/folio?style=social)
+- [HeyAlgo](https://github.com/algominds-ai/heyalgo-cli) - AI outbound sales agent and hosted 68-tool MCP server ([heyalgo.ai](https://heyalgo.ai), Official MCP Registry `ai.heyalgo/mcp`) for B2B lead discovery, dated buying signals, cold email, LinkedIn outreach, and approval-first reply workflows over OAuth 2.1 (`https://app.heyalgo.ai/api/mcp`). MIT CLI. ![GitHub Repo stars](https://img.shields.io/github/stars/algominds-ai/heyalgo-cli?style=social)
 
 ## Frameworks
 
