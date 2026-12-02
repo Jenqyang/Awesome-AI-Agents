@@ -337,6 +337,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [SearchPlus](https://github.com/Explor3Universe/SearchPlus) - Agent Skill that guides deep web research through refutation searches and primary-source checks, and labels what it could not verify; installs in Claude Code, Codex, Gemini CLI and other agents. ![GitHub Repo stars](https://img.shields.io/github/stars/Explor3Universe/SearchPlus?style=social)
 - [Folio Wiki](https://github.com/evergreen-it-dev/folio) - MIT-licensed, self-hosted team wiki whose pages are Markdown files in Git, with a built-in MCP server that lets agents search, read and edit pages, data tables and whiteboards. ![GitHub Repo stars](https://img.shields.io/github/stars/evergreen-it-dev/folio?style=social)
 
+- [OursMeme MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp) - Remote MCP server (48 core tools plus 50 Binance Agentic Wallet tools) for BNB Chain perpetual futures and permissionless market launches, supporting 0-Fee Mode (0% open/close and stop-out fees), 0.02% OI-balanced Low-Fee Mode, and 24/7 Pyth-priced BTC, ETH, and Gold perps with bounded session permissions. ![GitHub Repo stars](https://img.shields.io/github/stars/muranwirebaugh-cmyk/ours-mcp?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
