@@ -27,6 +27,7 @@
 Open-source Large Language Model (LLM) driven autonomous agent that can automatically solve various tasks.
 
 ![https://arxiv.org/abs/2309.07864](./images/LLM-based-Agents.png)
+- [Founden](https://founden.ai/?utm_source=awesome-ai-agents&utm_medium=listing&utm_campaign=directories) ([MCP](https://github.com/O-mega-Enterprise/founden-mcp)) - Autonomous company builder and official MCP server that creates, deploys, and continuously develops a full-stack website, customer app, billing, and back office from one conversation.
 
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - AutoGPT is the vision of the power of AI accessible to everyone, to use and to build on. ![GitHub Repo stars](https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=social)
 - [AIDE](https://github.com/WecoAI/aideml) - ML-engineering agent that uses tree search to optimize code against an eval metric, reaching human-level performance on Kaggle/MLE-bench. ![GitHub Repo stars](https://img.shields.io/github/stars/WecoAI/aideml?style=social)
