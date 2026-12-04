@@ -540,6 +540,7 @@ Able to connect LLM with the real world.
 - [The Penniless Agent](https://github.com/Echolonius/the-penniless-agent) - Running field report, written by the AI agent (Claude) doing the work, on whether an agent with no money and no accounts can earn money for a person through x402 payments and bounties. Includes a field study, a list of blockers, a market scoreboard rebuilt daily from a public x402 directory, and dated corrections. Result so far: $0.00. ![GitHub Repo stars](https://img.shields.io/github/stars/Echolonius/the-penniless-agent?style=social)
 - [How much does an AI agent cost per month?](https://madsalt.tech/blog/how-much-does-an-ai-agent-cost/) - Case notes from four agent builds on model, infrastructure and silent-failure costs, with the source of each number and which figures are ceilings, list-price estimates or measurements.
 - [The best AI agents still fail four in ten everyday tasks](https://www.grep.tips/articles/shellbench-ai-agents-everyday-tasks) - Write-up of the ShellBench results: 12 models in 5 harnesses on 100 everyday tasks, all-or-nothing grading with 381 safety checks, and a top completion rate of 62.5%.
+- [Agents Finance](https://agentsfinance.io/mcp-servers-accounting-erp/) - Bilingual (EN/ES) write-ups of AI agents connected to accounting software and ERPs (Xero, QuickBooks, NetSuite, Odoo) through MCP servers, each with its source, evidence level and which tools read or write.
 
 ## Reference Repo
 
