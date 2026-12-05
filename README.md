@@ -344,6 +344,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [SearchPlus](https://github.com/Explor3Universe/SearchPlus) - Agent Skill that guides deep web research through refutation searches and primary-source checks, and labels what it could not verify; installs in Claude Code, Codex, Gemini CLI and other agents. ![GitHub Repo stars](https://img.shields.io/github/stars/Explor3Universe/SearchPlus?style=social)
 - [Folio Wiki](https://github.com/evergreen-it-dev/folio) - MIT-licensed, self-hosted team wiki whose pages are Markdown files in Git, with a built-in MCP server that lets agents search, read and edit pages, data tables and whiteboards. ![GitHub Repo stars](https://img.shields.io/github/stars/evergreen-it-dev/folio?style=social)
 - [AnchorDoc](https://github.com/ryanvii/AnchorDoc) - A local MCP tool that helps agents navigate long PDFs, check exact quotes and table values against source pages, and recompute formulas from those values. It flags claims when the available evidence is incomplete. ![GitHub Repo stars](https://img.shields.io/github/stars/ryanvii/AnchorDoc?style=social)
+- [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) - Zero-dependency MIT security & reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension auditing MCP configs (`mcp.json`, `mcp.yaml`) and AI agent rules (`AGENTS.md`, `.cursorrules`) against 16 rules with `--fix`. ![GitHub Repo stars](https://img.shields.io/github/stars/CraftCamp1/mcp-config-guard?style=social)
 
 ## Frameworks
 
