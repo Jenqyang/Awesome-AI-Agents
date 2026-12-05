@@ -188,6 +188,7 @@ Open-source Large Language Model (LLM) driven Multi-Agent that can automatically
 - [OpenAutark](https://github.com/teydra/OpenAutark) - Open-source desktop app for your own AI team: a manager, specialist agents, memory and tasks on your PC, with configurable coding-agent, API and local-model backends. ![GitHub Repo stars](https://img.shields.io/github/stars/teydra/OpenAutark?style=social)
 - [Oven Spring](https://github.com/shinpr/ovenspring) - Software factory where a lead agent plans sprints from a product goal and open issues, and coding agents (Claude Code, Codex or OpenCode, chosen per role) take each issue through design, review and CI to merge under the repository's own checks, review bots and merge rules. ![GitHub Repo stars](https://img.shields.io/github/stars/shinpr/ovenspring?style=social)
 - [Hub by Icons8](https://github.com/icons8/hub) - Self-hosted coordinator that runs dozens of coding-agent sessions (Claude Code, Codex) as one team: it hands out tasks, keeps every session in order and brings you only the decisions, in a browser or Telegram. ![GitHub Repo stars](https://img.shields.io/github/stars/icons8/hub?style=social)
+- [Seira](https://github.com/seira-bot/seira) - Apache-2.0, local-first desktop app for Windows, macOS and Linux that runs Claude Code, Codex, Gemini and other coding-agent CLIs as a team of bots, with roles, task handoff between bots, group chats and human approval for each step that matters. ![GitHub Repo stars](https://img.shields.io/github/stars/seira-bot/seira?style=social)
 
 ### Agent Society Simulation
 
