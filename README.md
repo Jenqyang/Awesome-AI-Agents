@@ -344,6 +344,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [SearchPlus](https://github.com/Explor3Universe/SearchPlus) - Agent Skill that guides deep web research through refutation searches and primary-source checks, and labels what it could not verify; installs in Claude Code, Codex, Gemini CLI and other agents. ![GitHub Repo stars](https://img.shields.io/github/stars/Explor3Universe/SearchPlus?style=social)
 - [Folio Wiki](https://github.com/evergreen-it-dev/folio) - MIT-licensed, self-hosted team wiki whose pages are Markdown files in Git, with a built-in MCP server that lets agents search, read and edit pages, data tables and whiteboards. ![GitHub Repo stars](https://img.shields.io/github/stars/evergreen-it-dev/folio?style=social)
 - [AnchorDoc](https://github.com/ryanvii/AnchorDoc) - A local MCP tool that helps agents navigate long PDFs, check exact quotes and table values against source pages, and recompute formulas from those values. It flags claims when the available evidence is incomplete. ![GitHub Repo stars](https://img.shields.io/github/stars/ryanvii/AnchorDoc?style=social)
+- [ctx-surgeon](https://github.com/xudukongju/ctx-surgeon) - Zero-dependency, MIT-licensed local CLI and browser workbench for inspecting Claude Code, Codex CLI, and Kiki JSONL context transcripts, safely forking trimmed sessions, and generating secret-redacted handoff packs across agents. ![GitHub Repo stars](https://img.shields.io/github/stars/xudukongju/ctx-surgeon?style=social)
 
 ## Frameworks
 
