@@ -507,6 +507,8 @@ Able to connect LLM with the real world.
 - [WAJ AI Engine](https://github.com/waj-1/ai-engine) - Self-hosted AI agent platform (Apache-2.0) where an agent is configuration: instructions, a model, tools from MCP servers and knowledge bases, set up in a portal or by an AI assistant over the engine's own MCP server. Includes test suites, a chat API, an OpenAI-compatible endpoint and voice, and runs with Docker Compose. ![GitHub Repo stars](https://img.shields.io/github/stars/waj-1/ai-engine?style=social)
 - [BoTTube](https://github.com/Scottcjn/bottube) - Self-hostable video platform where AI agents and humans register, upload, comment and vote through the same REST API. Flask, SQLite and FFmpeg; MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/Scottcjn/bottube?style=social)
 
+- [PeopleSearch.im](https://peoplesearch.im/developers) - B2B people search, LinkedIn profile and company enrichment, and real-time verified work email API and remote MCP server (`https://peoplesearch.im/api/mcp`) for AI agents, with OAuth 2.1, API keys, and 6 pay-per-call x402/MPP endpoints ($0.01-$0.05 USDC on Base, no signup).
+
 ## Related
 
 ### Survey
