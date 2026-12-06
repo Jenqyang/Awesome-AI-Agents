@@ -552,6 +552,8 @@ Able to connect LLM with the real world.
 - [The best AI agents still fail four in ten everyday tasks](https://www.grep.tips/articles/shellbench-ai-agents-everyday-tasks) - Write-up of the ShellBench results: 12 models in 5 harnesses on 100 everyday tasks, all-or-nothing grading with 381 safety checks, and a top completion rate of 62.5%.
 - [Agents Finance](https://agentsfinance.io/mcp-servers-accounting-erp/) - Bilingual (EN/ES) write-ups of AI agents connected to accounting software and ERPs (Xero, QuickBooks, NetSuite, Odoo) through MCP servers, each with its source, evidence level and which tools read or write.
 
+- [2026 Answering Service & AI Receptionist Pricing Index](https://oncrew.ai/answering-service-pricing-index) - Open CC-BY-4.0 benchmark comparing 85 US answering services and AI voice receptionists (60 published-rate, 25 quote-only) with a storm-week 1x-4x call-surge bill calculator and open JSON/CSV datasets ([GitHub](https://github.com/Quirk6/answering-service-pricing-index-2026)).
+
 ## Reference Repo
 
 - [awesome-llm-powered-agent](https://github.com/hyp1231/awesome-llm-powered-agent) - Awesome things about LLM-powered agents. Papers / Repos / Blogs / ...
