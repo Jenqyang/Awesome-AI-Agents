@@ -344,6 +344,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [SearchPlus](https://github.com/Explor3Universe/SearchPlus) - Agent Skill that guides deep web research through refutation searches and primary-source checks, and labels what it could not verify; installs in Claude Code, Codex, Gemini CLI and other agents. ![GitHub Repo stars](https://img.shields.io/github/stars/Explor3Universe/SearchPlus?style=social)
 - [Folio Wiki](https://github.com/evergreen-it-dev/folio) - MIT-licensed, self-hosted team wiki whose pages are Markdown files in Git, with a built-in MCP server that lets agents search, read and edit pages, data tables and whiteboards. ![GitHub Repo stars](https://img.shields.io/github/stars/evergreen-it-dev/folio?style=social)
 - [AnchorDoc](https://github.com/ryanvii/AnchorDoc) - A local MCP tool that helps agents navigate long PDFs, check exact quotes and table values against source pages, and recompute formulas from those values. It flags claims when the available evidence is incomplete. ![GitHub Repo stars](https://img.shields.io/github/stars/ryanvii/AnchorDoc?style=social)
+- [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - MIT-licensed single-binary Rust CLI and 37-tool local stdio MCP server (`io.github.xgbtxy/ap`) for coding agents: Tree-sitter AST navigation, hashline/AST patching, SQLite FTS5 log compression, 50-slot WAL undo, headless CDP browser QA, and Win32 Job Object sandboxing. ![GitHub Repo stars](https://img.shields.io/github/stars/xgbtxy/ap?style=social)
 
 ## Frameworks
 
