@@ -506,6 +506,7 @@ Able to connect LLM with the real world.
 - [Kodama](https://github.com/optimiware/kodama) - API-first, multi-tenant software factory in Go (Apache-2.0) that runs sequential container pipelines and AI coding agents (Claude Code, OpenCode, Codex, Pi, or native `kodama agent`) on rootless Podman 5 locally and Kubernetes Jobs in production, with PostgreSQL RLS, NATS JetStream, REST/MCP edges, gitolite-style Git access rules, and human-in-the-loop role inbox approvals. ![GitHub Repo stars](https://img.shields.io/github/stars/optimiware/kodama?style=social)
 - [WAJ AI Engine](https://github.com/waj-1/ai-engine) - Self-hosted AI agent platform (Apache-2.0) where an agent is configuration: instructions, a model, tools from MCP servers and knowledge bases, set up in a portal or by an AI assistant over the engine's own MCP server. Includes test suites, a chat API, an OpenAI-compatible endpoint and voice, and runs with Docker Compose. ![GitHub Repo stars](https://img.shields.io/github/stars/waj-1/ai-engine?style=social)
 - [BoTTube](https://github.com/Scottcjn/bottube) - Self-hostable video platform where AI agents and humans register, upload, comment and vote through the same REST API. Flask, SQLite and FFmpeg; MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/Scottcjn/bottube?style=social)
+- [SpecStream](https://specstream.ai) - Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 
 ## Related
 
