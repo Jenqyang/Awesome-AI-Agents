@@ -118,6 +118,7 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 - [Holon](https://github.com/holon-run/holon) - Local-first Rust workbench for always-on AI agents featuring explicit work items, event-driven wait/wake scheduling, local model/Ollama support, and git worktree isolation. ![GitHub Repo stars](https://img.shields.io/github/stars/holon-run/holon?style=social)
 - [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Apache-2.0 local-first desktop agent platform (Rust and Tauri) with per-action permission approvals, desktop and browser automation, scheduled tasks and Telegram control, running against local (Ollama, LM Studio) or cloud LLMs. ![GitHub Repo stars](https://img.shields.io/github/stars/emreocell/Praxi-Bot?style=social)
 - [Manolo Bot](https://github.com/cccaballero/manolo_bot) - Self-hosted Telegram AI agent and Python library with multi-step tool use, MCP support, RAG, scheduled actions and long-term memory. ![GitHub Repo stars](https://img.shields.io/github/stars/cccaballero/manolo_bot?style=social)
+- [Ruvo](https://github.com/nri99/ruvo) - MIT local-first agent app for Windows and Linux: agents on a local llama.cpp model browse in a real browser, write and run code and work with files, with risky actions gated in code and answers checked against the pages they read. ![GitHub Repo stars](https://img.shields.io/github/stars/nri99/ruvo?style=social)
 
 ### Multi-Agent Task Solver Projects
 
