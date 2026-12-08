@@ -436,6 +436,8 @@ Quickly build and customize agents.
 
 - [Rudder](https://github.com/Undertone0809/rudder) - Local agent harness for self-improving agent teams: turns goals into tracked issues, runs scheduled agent heartbeats across runtimes (Codex, Claude, Cursor, Bash), enforces human approval gates, and turns review feedback into reusable skills and memory. Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
 
+- [Autocode](https://github.com/myurasov/Autocode) - Self-hosted server and plugin for long-running OpenCode agents: scheduled and idle wakes, per-agent cost caps, messages and locks across machines, retry and compaction, and an Inbox where agents wait for the owner's decisions. Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/myurasov/Autocode?style=social)
+
 ## Benchmark/Evaluator
 
 Benchmarks to evaluate LLM-as-Agent across a variety of environments.
