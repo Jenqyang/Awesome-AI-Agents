@@ -435,6 +435,7 @@ Quickly build and customize agents.
 - [Kaiban Distributed](https://github.com/andreibesleaga/kaiban-distributed) - TypeScript/Node.js runtime that runs AI agents as separately deployed actor-model nodes, coordinated over Redis (BullMQ) or Kafka messaging, with a Kanban-style view of the workflow; works with KaibanJS agents and supports A2A and MCP. Apache-2.0 library, GPL-3.0 app. ![GitHub Repo stars](https://img.shields.io/github/stars/andreibesleaga/kaiban-distributed?style=social)
 
 - [Rudder](https://github.com/Undertone0809/rudder) - Local agent harness for self-improving agent teams: turns goals into tracked issues, runs scheduled agent heartbeats across runtimes (Codex, Claude, Cursor, Bash), enforces human approval gates, and turns review feedback into reusable skills and memory. Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
+- [Astreus](https://github.com/astreus-ai/astreus) - TypeScript framework for building AI agents on Node.js 22+: per-agent persistent memory with vector search, a knowledge base for RAG (PostgreSQL with pgvector), graph workflows with dependencies and parallel steps, sub-agent delegation, plugin tools with JSON schema validation, MCP tools, and scheduled runs. Works with OpenAI, Anthropic, Gemini, and Ollama. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/astreus-ai/astreus?style=social)
 
 ## Benchmark/Evaluator
 
