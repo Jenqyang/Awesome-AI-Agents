@@ -352,6 +352,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [AnchorDoc](https://github.com/ryanvii/AnchorDoc) - A local MCP tool that helps agents navigate long PDFs, check exact quotes and table values against source pages, and recompute formulas from those values. It flags claims when the available evidence is incomplete. ![GitHub Repo stars](https://img.shields.io/github/stars/ryanvii/AnchorDoc?style=social)
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Apache-2.0 cross-market equity screening CLI, read-only local web workbench, and stdlib MCP transport server (14 tools, 4 resources) with deterministic YAML factor filters, risk-flag-based score caps for optional LLM re-ranking, and a public T+N paper track-record audit. ![GitHub Repo stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=social)
 
+- [LGUI](https://github.com/LumioGames/LGUI) - Engine-independent cross-engine game UI framework and 6-skill coding-agent plugin (Claude Code, Codex, OpenCode, DSH): author FairyGUI + TypeScript MVC in the browser with headless flow tests (`lgui test`) and multi-viewport screenshot checks (`lgui verify`), then export to Unity. Source-available (PolyForm Shield 1.0.0). ![GitHub Repo stars](https://img.shields.io/github/stars/LumioGames/LGUI?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
