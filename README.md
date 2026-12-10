@@ -436,6 +436,8 @@ Quickly build and customize agents.
 
 - [Rudder](https://github.com/Undertone0809/rudder) - Local agent harness for self-improving agent teams: turns goals into tracked issues, runs scheduled agent heartbeats across runtimes (Codex, Claude, Cursor, Bash), enforces human approval gates, and turns review feedback into reusable skills and memory. Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
 
+- [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - MIT-licensed spec-driven multi-agent development and adversarial review framework for Claude Code, Codex, OpenCode, and DeepSeek Harness (DSH): `.spec/` single source of truth, contract-first parallel dispatch, independent read-only code reviewer, and automated lint/verification gates. ![GitHub Repo stars](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=social)
+
 ## Benchmark/Evaluator
 
 Benchmarks to evaluate LLM-as-Agent across a variety of environments.
