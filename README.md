@@ -435,6 +435,7 @@ Quickly build and customize agents.
 - [Kaiban Distributed](https://github.com/andreibesleaga/kaiban-distributed) - TypeScript/Node.js runtime that runs AI agents as separately deployed actor-model nodes, coordinated over Redis (BullMQ) or Kafka messaging, with a Kanban-style view of the workflow; works with KaibanJS agents and supports A2A and MCP. Apache-2.0 library, GPL-3.0 app. ![GitHub Repo stars](https://img.shields.io/github/stars/andreibesleaga/kaiban-distributed?style=social)
 
 - [Rudder](https://github.com/Undertone0809/rudder) - Local agent harness for self-improving agent teams: turns goals into tracked issues, runs scheduled agent heartbeats across runtimes (Codex, Claude, Cursor, Bash), enforces human approval gates, and turns review feedback into reusable skills and memory. Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/Undertone0809/rudder?style=social)
+- [Olano](https://github.com/olano-ai/olano) - Self-hosted Python runtime for a team of AI agents, with per-agent memory, tools, messaging channels, a scheduler, approval gates, a web dashboard, and MCP and A2A client/server support. ![GitHub Repo stars](https://img.shields.io/github/stars/olano-ai/olano?style=social)
 
 ## Benchmark/Evaluator
 
