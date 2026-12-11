@@ -445,6 +445,8 @@ Quickly build and customize agents.
 
 - [Autocode](https://github.com/myurasov/Autocode) - Self-hosted server and plugin for long-running OpenCode agents: scheduled and idle wakes, per-agent cost caps, messages and locks across machines, retry and compaction, and an Inbox where agents wait for the owner's decisions. Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/myurasov/Autocode?style=social)
 
+- [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - MIT-licensed spec-driven multi-agent development and adversarial review framework for Claude Code, Codex, OpenCode, and DeepSeek Harness (DSH): `.spec/` single source of truth, contract-first parallel dispatch, independent read-only code reviewer, and automated lint/verification gates. ![GitHub Repo stars](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=social)
+
 ## Benchmark/Evaluator
 
 Benchmarks to evaluate LLM-as-Agent across a variety of environments.
