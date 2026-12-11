@@ -478,6 +478,7 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [Michelin](https://github.com/krishansubudhi/michelin) - Eval harness that runs a whole agent system through user journeys written in YAML; an LLM drives the agent and blind LLM judges score the recorded evidence. ![GitHub Repo stars](https://img.shields.io/github/stars/krishansubudhi/michelin?style=social)
 - [Agentry](https://github.com/dortort/agentry) - Playwright-style end-to-end testing framework for AI agent CLIs (Claude Code, Codex, Gemini, Antigravity), MCP servers, and skills with structural tool-call assertions and deterministic CI transcript replay. ![GitHub Repo stars](https://img.shields.io/github/stars/dortort/agentry?style=social)
 - [Word Spies LLM benchmark](https://huggingface.co/datasets/daluan/word-spies-llm-benchmark) - Open dataset (CC BY 4.0) of 904 team word-association games played entirely by LLM agents, where a clue-giver and a guesser cooperate against another team; each clue records its intended targets, stated reasoning and grade, and each guess its outcome.
+- [vibecode-anything](https://github.com/nguyenthanhthe/vibecode-anything) - Zero-dependency differential verification oracle and benchmark harness that locks reference specs into isolated external holdout vaults to catch stubbed, overfit, or tampered coding-agent outputs across CLI, web, API, repo, image, and video domains. ![GitHub Repo stars](https://img.shields.io/github/stars/nguyenthanhthe/vibecode-anything?style=social)
 
 ## Platforms/API
 
