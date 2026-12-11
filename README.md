@@ -126,6 +126,7 @@ Open-source Large Language Model (LLM) driven Multi-Agent that can automatically
 
 ![](./images/multi-agent.png)
 
+- [headagent](https://github.com/furkanyesildag/headagent) - MIT, zero-dependency Node CLI that runs Claude Code, Codex, Antigravity and OpenCode (local models included) as one team: a lead plans and assigns tasks, members work in separate git worktrees, and an agent from another vendor reviews the diff; also an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/furkanyesildag/headagent?style=social)
 - [APX](https://github.com/agentprojectcontext/apx) - Open-source runtime for project-scoped agent teams with delegation, persistent local state, scheduled routines, an embedded browser, and messaging channels; supports local and external model providers. ![GitHub Repo stars](https://img.shields.io/github/stars/agentprojectcontext/apx?style=social)
 - [MetaGPT](https://github.com/geekan/MetaGPT) - 🌟 The Multi-Agent Framework: Given one line Requirement, return PRD, Design, Tasks, Repo ![GitHub Repo stars](https://img.shields.io/github/stars/geekan/MetaGPT?style=social)
 - [ChatDev](https://github.com/OpenBMB/ChatDev) - Create Customized Software using Natural Language Idea (through LLM-powered Multi-Agent Collaboration) ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/ChatDev?style=social)
