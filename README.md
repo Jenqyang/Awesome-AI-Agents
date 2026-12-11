@@ -446,6 +446,7 @@ Quickly build and customize agents.
 - [Autocode](https://github.com/myurasov/Autocode) - Self-hosted server and plugin for long-running OpenCode agents: scheduled and idle wakes, per-agent cost caps, messages and locks across machines, retry and compaction, and an Inbox where agents wait for the owner's decisions. Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/myurasov/Autocode?style=social)
 
 - [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - MIT-licensed spec-driven multi-agent development and adversarial review framework for Claude Code, Codex, OpenCode, and DeepSeek Harness (DSH): `.spec/` single source of truth, contract-first parallel dispatch, independent read-only code reviewer, and automated lint/verification gates. ![GitHub Repo stars](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=social)
+- [Astreus](https://github.com/astreus-ai/astreus) - TypeScript framework for building AI agents on Node.js 22+: per-agent persistent memory with vector search, a knowledge base for RAG (PostgreSQL with pgvector), graph workflows with dependencies and parallel steps, sub-agent delegation, plugin tools with JSON schema validation, and MCP tools. Works with OpenAI, Anthropic, Gemini, and Ollama. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/astreus-ai/astreus?style=social)
 
 ## Benchmark/Evaluator
 
