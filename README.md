@@ -447,6 +447,8 @@ Quickly build and customize agents.
 
 - [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - MIT-licensed spec-driven multi-agent development and adversarial review framework for Claude Code, Codex, OpenCode, and DeepSeek Harness (DSH): `.spec/` single source of truth, contract-first parallel dispatch, independent read-only code reviewer, and automated lint/verification gates. ![GitHub Repo stars](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=social)
 
+- [MCPMails](https://github.com/FlicLabs/mcpmails-mcp) - MIT-licensed Agent Skills suite and remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`, Official MCP Registry `com.mcpmails/mcpmails`) for autonomous physical USPS mail (4x6/6x9 photo postcards, First-Class letters, USPS Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM drops) and bare-metal custom-domain email fleets, settled via Stripe Checkout or HTTP x402 Base Mainnet USDC (`https://mcpmails.com/api/physical/x402/pay`). ![GitHub Repo stars](https://img.shields.io/github/stars/FlicLabs/mcpmails-mcp?style=social)
+
 ## Benchmark/Evaluator
 
 Benchmarks to evaluate LLM-as-Agent across a variety of environments.
