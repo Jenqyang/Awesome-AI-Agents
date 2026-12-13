@@ -445,7 +445,9 @@ Quickly build and customize agents.
 
 - [Autocode](https://github.com/myurasov/Autocode) - Self-hosted server and plugin for long-running OpenCode agents: scheduled and idle wakes, per-agent cost caps, messages and locks across machines, retry and compaction, and an Inbox where agents wait for the owner's decisions. Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/myurasov/Autocode?style=social)
 
-- [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - MIT-licensed spec-driven multi-agent development and adversarial review framework for Claude Code, Codex, OpenCode, and DeepSeek Harness (DSH): `.spec/` single source of truth, contract-first parallel dispatch, independent read-only code reviewer, and automated lint/verification gates. ![GitHub Repo stars](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=social)
+- [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)
+
+- [Webin Agentic Intel Hub](https://github.com/webinstudio-plugins/webin-agentic-web-hub) - 100% static browser-native 3-agent Open Agentic Website (Worldwide Agentic Web MVP 0.3) combining live Streamable HTTP MCP security/FinOps/KRX intelligence, an offline `mcp.json` secret scanner, cross-origin action bridges, and Web Crypto SHA-256 verifiable audit dossiers. - MIT-licensed spec-driven multi-agent development and adversarial review framework for Claude Code, Codex, OpenCode, and DeepSeek Harness (DSH): `.spec/` single source of truth, contract-first parallel dispatch, independent read-only code reviewer, and automated lint/verification gates. ![GitHub Repo stars](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=social)
 
 ## Benchmark/Evaluator
 
