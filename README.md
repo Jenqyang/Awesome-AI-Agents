@@ -527,6 +527,8 @@ Able to connect LLM with the real world.
 - [WAJ AI Engine](https://github.com/waj-1/ai-engine) - Self-hosted AI agent platform (Apache-2.0) where an agent is configuration: instructions, a model, tools from MCP servers and knowledge bases, set up in a portal or by an AI assistant over the engine's own MCP server. Includes test suites, a chat API, an OpenAI-compatible endpoint and voice, and runs with Docker Compose. ![GitHub Repo stars](https://img.shields.io/github/stars/waj-1/ai-engine?style=social)
 - [BoTTube](https://github.com/Scottcjn/bottube) - Self-hostable video platform where AI agents and humans register, upload, comment and vote through the same REST API. Flask, SQLite and FFmpeg; MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/Scottcjn/bottube?style=social)
 
+- [B2B x402 MCP Gateway](https://github.com/buibuibui9527/b2b-x402-mcp-gateway) - Zero-key Remote MCP server and HTTP 402 (x402) API gateway exposing 84 live B2B, security, macro, and DeFi tools (SEC EDGAR, CISA KEV, OSV/deps.dev, Solana/EVM token audits, Hyperliquid funding, Polymarket) on Cloudflare Workers with free interactive playground. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/buibuibui9527/b2b-x402-mcp-gateway?style=social)
+
 ## Related
 
 ### Survey
