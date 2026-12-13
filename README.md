@@ -486,6 +486,7 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [Agentry](https://github.com/dortort/agentry) - Playwright-style end-to-end testing framework for AI agent CLIs (Claude Code, Codex, Gemini, Antigravity), MCP servers, and skills with structural tool-call assertions and deterministic CI transcript replay. ![GitHub Repo stars](https://img.shields.io/github/stars/dortort/agentry?style=social)
 - [Word Spies LLM benchmark](https://huggingface.co/datasets/daluan/word-spies-llm-benchmark) - Open dataset (CC BY 4.0) of 904 team word-association games played entirely by LLM agents, where a clue-giver and a guesser cooperate against another team; each clue records its intended targets, stated reasoning and grade, and each guess its outcome.
 - [vibecode-anything](https://github.com/nguyenthanhthe/vibecode-anything) - Zero-dependency differential verification oracle and benchmark harness that locks reference specs into isolated external holdout vaults to catch stubbed, overfit, or tampered coding-agent outputs across CLI, web, API, repo, image, and video domains. ![GitHub Repo stars](https://img.shields.io/github/stars/nguyenthanhthe/vibecode-anything?style=social)
+- [AgentClash](https://github.com/agentclash/agentclash) - Runs several AI agents or models on the same real task in isolated sandboxes, scores them live, keeps step-by-step replays, and turns failures into CI regression gates. ![GitHub Repo stars](https://img.shields.io/github/stars/agentclash/agentclash?style=social)
 
 ## Platforms/API
 
