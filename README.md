@@ -358,6 +358,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Apache-2.0 cross-market equity screening CLI, read-only local web workbench, and stdlib MCP transport server (14 tools, 4 resources) with deterministic YAML factor filters, risk-flag-based score caps for optional LLM re-ranking, and a public T+N paper track-record audit. ![GitHub Repo stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=social)
 - [cloud-alter-ego](https://github.com/SebastiaanBoon/cloud-alter-ego) - MIT template with Python hooks that inject working rules from a Git repo into Claude Code or Codex sessions and journal turns there; devices only share what Git has synced, automatic lines are shortened, and agents may still ignore the rules. ![GitHub Repo stars](https://img.shields.io/github/stars/SebastiaanBoon/cloud-alter-ego?style=social)
 
+- [Health Vietnam Clinical Skills & Remote MCP](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language clinical & nutrition knowledge hub offering 5 installable `SKILL.md` agent skills (medical Q&A with red-flag triage, hospital lab interpretation, WHO Asia-Pacific BMI/GLP-1 nutrition, maternal/sleep wellness) and a live zero-auth Remote MCP server (`https://healthvietnam.com/mcp`) with 13 deterministic clinical calculators. ![GitHub Repo stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
