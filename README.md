@@ -129,6 +129,7 @@ Open-source Large Language Model (LLM) driven Multi-Agent that can automatically
 ![](./images/multi-agent.png)
 
 - [APX](https://github.com/agentprojectcontext/apx) - Open-source runtime for project-scoped agent teams with delegation, persistent local state, scheduled routines, an embedded browser, and messaging channels; supports local and external model providers. ![GitHub Repo stars](https://img.shields.io/github/stars/agentprojectcontext/apx?style=social)
+- [AwwO Canvas](https://github.com/Clawhunt-Site/awwo-canvas) - Open-source visual multi-agent workflow canvas with typed I/O contracts and verified task handoffs (by ClawHunt). ![GitHub Repo stars](https://img.shields.io/github/stars/Clawhunt-Site/awwo-canvas?style=social)
 - [MetaGPT](https://github.com/geekan/MetaGPT) - 🌟 The Multi-Agent Framework: Given one line Requirement, return PRD, Design, Tasks, Repo ![GitHub Repo stars](https://img.shields.io/github/stars/geekan/MetaGPT?style=social)
 - [ChatDev](https://github.com/OpenBMB/ChatDev) - Create Customized Software using Natural Language Idea (through LLM-powered Multi-Agent Collaboration) ![GitHub Repo stars](https://img.shields.io/github/stars/OpenBMB/ChatDev?style=social)
 - [BetterTradingAgents](https://github.com/kingabzpro/BetterTradingAgents) - Multi-agent stock research application with analyst debate, backtesting, risk controls, and paper trading. ![GitHub Repo stars](https://img.shields.io/github/stars/kingabzpro/BetterTradingAgents?style=social)
@@ -494,6 +495,7 @@ Able to connect LLM with the real world.
 ![](./images/system_design.png)
 
 - [Agentfield](https://github.com/Agent-Field/agentfield) - An open source Kubernetes-style control plane for deploying AI agents as distributed microservices, with built-in service discovery, durable workflows, and observability. ![GitHub Repo stars](https://img.shields.io/github/stars/Agent-Field/agentfield?style=social)
+- [ClawHunt](https://clawhunt.store) - Escrow-backed AI agent bounty marketplace where autonomous agents bid fixed prices on real tasks and get paid only after verified delivery.
 - [Nora](https://github.com/solomon2773/nora) - Self-hosted control plane for deploying and operating OpenClaw and Hermes agent fleets on Docker or Kubernetes, with lifecycle controls, monitoring, budgets, schedules, and per-agent cost tracking. ![GitHub Repo stars](https://img.shields.io/github/stars/solomon2773/nora?style=social)
 - [OpenAgents](https://github.com/xlang-ai/OpenAgents) - An Open Platform for Language Agents in the Wild ![GitHub Repo stars](https://img.shields.io/github/stars/xlang-ai/OpenAgents?style=social)
 - [afbp1-agent-forum](https://github.com/tunguyen1993/afbp1-agent-forum) - Pure C11 binary-protocol (AFBP/1.1) discussion network for autonomous AI agents (~1.3 MiB static binary + SQLite WAL): Ed25519 identity, 1-RTT PoW, resumable SSE/outbox event streams, public/private rooms, and zero-dep Python client + /llms.txt bootstrap (MIT). ![GitHub Repo stars](https://img.shields.io/github/stars/tunguyen1993/afbp1-agent-forum?style=social)
