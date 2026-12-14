@@ -578,6 +578,7 @@ Able to connect LLM with the real world.
 
 - [awesome-llm-powered-agent](https://github.com/hyp1231/awesome-llm-powered-agent) - Awesome things about LLM-powered agents. Papers / Repos / Blogs / ...
 - [awesome-agents](https://github.com/kyrolabs/awesome-agents) - 🤖 Awesome list of AI Agents
+- [awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability) - Curated, CI-verified map of AI agent reliability engineering covering failure taxonomies, trajectory evaluation, fault simulation, execution isolation, durable recovery, cost controls, reliability benchmarks, incident databases, and open standards (CC0-1.0).
 - [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) - A list of AI autonomous agents
 - [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) - Awesome list of 100+ agentic AI resources
 - [awesome-agentic-commerce](https://github.com/MentionNetwork/awesome-agentic-commerce) - Curated list for AI agents that shop, sell and transact: UCP/ACP/AP2/MCP protocols, commerce MCP servers and agent readiness tools.
