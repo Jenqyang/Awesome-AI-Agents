@@ -131,6 +131,7 @@ Open-source Large Language Model (LLM) driven Multi-Agent that can automatically
 
 ![](./images/multi-agent.png)
 
+- [Ocellus](https://github.com/ccobcode/ocellus) - Self-hosted AGPL-3.0 platform where a planner hands work to LLM agent roles (recon, exploitation, code auditing, review, report writing) for goal-driven black-box testing and source code audits of authorized targets; draft findings are re-checked by a reviewer agent from a clean context, and state is kept in PostgreSQL so runs resume after restarts. ![GitHub Repo stars](https://img.shields.io/github/stars/ccobcode/ocellus?style=social)
 - [kwant](https://github.com/alexsergivan/kwant) - Self-hosted team of bots in one Rust binary (AGPL-3.0): bots hand work to each other with @mentions, run scheduled or webhook routines, and ask before risky steps; works with your own model accounts or local models. ![GitHub Repo stars](https://img.shields.io/github/stars/alexsergivan/kwant?style=social)
 - [APX](https://github.com/agentprojectcontext/apx) - Open-source runtime for project-scoped agent teams with delegation, persistent local state, scheduled routines, an embedded browser, and messaging channels; supports local and external model providers. ![GitHub Repo stars](https://img.shields.io/github/stars/agentprojectcontext/apx?style=social)
 - [MetaGPT](https://github.com/geekan/MetaGPT) - 🌟 The Multi-Agent Framework: Given one line Requirement, return PRD, Design, Tasks, Repo ![GitHub Repo stars](https://img.shields.io/github/stars/geekan/MetaGPT?style=social)
