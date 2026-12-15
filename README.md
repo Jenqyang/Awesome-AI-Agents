@@ -358,6 +358,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Apache-2.0 cross-market equity screening CLI, read-only local web workbench, and stdlib MCP transport server (14 tools, 4 resources) with deterministic YAML factor filters, risk-flag-based score caps for optional LLM re-ranking, and a public T+N paper track-record audit. ![GitHub Repo stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=social)
 - [cloud-alter-ego](https://github.com/SebastiaanBoon/cloud-alter-ego) - MIT template with Python hooks that inject working rules from a Git repo into Claude Code or Codex sessions and journal turns there; devices only share what Git has synced, automatic lines are shortened, and agents may still ignore the rules. ![GitHub Repo stars](https://img.shields.io/github/stars/SebastiaanBoon/cloud-alter-ego?style=social)
 
+- [OAra Prometheus](https://github.com/OAraLabs/Prometheus) - MIT-licensed local-first AI agent daemon (Python) and native desktop cockpit ([Beacon](https://github.com/OAraLabs/Beacon)) supporting local inference servers (llama.cpp, Ollama, vLLM) and cloud keys, with tool-call repair/GBNF grammars, SQLite lossless context + Markdown wiki, OAuth 2.1 MCP connectors, offline sandboxed HTML artifacts, and OS-enforced approval gates. ![GitHub Repo stars](https://img.shields.io/github/stars/OAraLabs/Prometheus?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
