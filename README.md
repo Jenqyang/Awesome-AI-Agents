@@ -504,6 +504,7 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [Word Spies LLM benchmark](https://huggingface.co/datasets/daluan/word-spies-llm-benchmark) - Open dataset (CC BY 4.0) of 904 team word-association games played entirely by LLM agents, where a clue-giver and a guesser cooperate against another team; each clue records its intended targets, stated reasoning and grade, and each guess its outcome.
 - [vibecode-anything](https://github.com/nguyenthanhthe/vibecode-anything) - Zero-dependency differential verification oracle and benchmark harness that locks reference specs into isolated external holdout vaults to catch stubbed, overfit, or tampered coding-agent outputs across CLI, web, API, repo, image, and video domains. ![GitHub Repo stars](https://img.shields.io/github/stars/nguyenthanhthe/vibecode-anything?style=social)
 - [decision-model-leaderboard](https://github.com/huytieu/decision-model-leaderboard) - MIT-licensed benchmark and public leaderboard for small decision models (classifier-style LLM calls) on accuracy and latency, with a Claude Code merge-gate plugin and an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/huytieu/decision-model-leaderboard?style=social)
+- [Verovo](https://github.com/roy-tong/Verovo) - MIT-licensed CLI and MCP server for AI agent spend verification and task-level cost evaluation, with reusable plain JSONL conformance fixtures in the repository. ![GitHub Repo stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=social)
 
 ## Platforms/API
 
