@@ -504,6 +504,8 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [Word Spies LLM benchmark](https://huggingface.co/datasets/daluan/word-spies-llm-benchmark) - Open dataset (CC BY 4.0) of 904 team word-association games played entirely by LLM agents, where a clue-giver and a guesser cooperate against another team; each clue records its intended targets, stated reasoning and grade, and each guess its outcome.
 - [vibecode-anything](https://github.com/nguyenthanhthe/vibecode-anything) - Zero-dependency differential verification oracle and benchmark harness that locks reference specs into isolated external holdout vaults to catch stubbed, overfit, or tampered coding-agent outputs across CLI, web, API, repo, image, and video domains. ![GitHub Repo stars](https://img.shields.io/github/stars/nguyenthanhthe/vibecode-anything?style=social)
 - [decision-model-leaderboard](https://github.com/huytieu/decision-model-leaderboard) - MIT-licensed benchmark and public leaderboard for small decision models (classifier-style LLM calls) on accuracy and latency, with a Claude Code merge-gate plugin and an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/huytieu/decision-model-leaderboard?style=social)
+- [Draconer Gift Benchmarks](https://github.com/DraconerGroup/draconer-gift-benchmarks-2026) - Open benchmark suite (CC-BY-4.0, 22 tables / 201 rows across CSV, JSON, and JSONL) evaluating 17 personalized-gift stores on landed checkout cost, extra-name fee traps, 300 DPI prepress specs, and 20-market delivery SLAs, paired with a zero-key 18-tool Streamable HTTP MCP server (`com.draconer/ucp-mcp`, v1.4.2). ![GitHub Repo stars](https://img.shields.io/github/stars/DraconerGroup/draconer-gift-benchmarks-2026?style=social)
+
 
 ## Platforms/API
 
