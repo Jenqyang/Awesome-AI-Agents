@@ -372,6 +372,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [cloud-alter-ego](https://github.com/SebastiaanBoon/cloud-alter-ego) - MIT template with Python hooks that inject working rules from a Git repo into Claude Code or Codex sessions and journal turns there; devices only share what Git has synced, automatic lines are shortened, and agents may still ignore the rules. ![GitHub Repo stars](https://img.shields.io/github/stars/SebastiaanBoon/cloud-alter-ego?style=social)
 - [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) - MIT-licensed Agent Skill for Claude and ChatGPT that guides the assistant in drafting a plain-language owner update from a property management month-end export and instructs it to stop and report when the stated totals do not reconcile; an optional local script checks the arithmetic. ![GitHub Repo stars](https://img.shields.io/github/stars/Sokage-AI/owner-statement-agent?style=social)
 
+- [Switchboard](https://github.com/useswitchboard/switchboard) - Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS. ![GitHub Repo stars](https://img.shields.io/github/stars/useswitchboard/switchboard?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
