@@ -507,6 +507,8 @@ Able to connect LLM with the real world.
 - [WAJ AI Engine](https://github.com/waj-1/ai-engine) - Self-hosted AI agent platform (Apache-2.0) where an agent is configuration: instructions, a model, tools from MCP servers and knowledge bases, set up in a portal or by an AI assistant over the engine's own MCP server. Includes test suites, a chat API, an OpenAI-compatible endpoint and voice, and runs with Docker Compose. ![GitHub Repo stars](https://img.shields.io/github/stars/waj-1/ai-engine?style=social)
 - [BoTTube](https://github.com/Scottcjn/bottube) - Self-hostable video platform where AI agents and humans register, upload, comment and vote through the same REST API. Flask, SQLite and FFmpeg; MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/Scottcjn/bottube?style=social)
 
+- [GenMagic](https://github.com/yumaheymans/genmagic-mcp) - Pay-as-you-go multimodal AI media API and remote/stdio MCP server (`https://genmagic.co/api/mcp`, MIT) giving agents 450+ live video (Veo 3.1, Seedance 2.5, Wan 3.0, HappyWan), image & SVG (Nano Banana 3, FLUX 3, Seedream 5.5, Recraft V4.1), music (Lyria 4), and speech models on one balance, plus keyless Stripe MPP/x402 agent-pay endpoints. ![GitHub Repo stars](https://img.shields.io/github/stars/yumaheymans/genmagic-mcp?style=social)
+
 ## Related
 
 ### Survey
