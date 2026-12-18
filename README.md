@@ -383,6 +383,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) - MIT-licensed Agent Skill for Claude and ChatGPT that guides the assistant in drafting a plain-language owner update from a property management month-end export and instructs it to stop and report when the stated totals do not reconcile; an optional local script checks the arithmetic. ![GitHub Repo stars](https://img.shields.io/github/stars/Sokage-AI/owner-statement-agent?style=social)
 - [GABBE](https://github.com/andreibesleaga/GABBE) - Open-source kit of agent skills, templates and guides that installs into Claude Code, Cursor, Copilot, Codex, Gemini and other coding agents; work is spec-driven and each lifecycle phase ends at a gate, six of them human approvals. Apache-2.0 code, CC-BY-SA-4.0 content. ![GitHub Repo stars](https://img.shields.io/github/stars/andreibesleaga/GABBE?style=social)
 
+- [OAra Prometheus](https://github.com/OAraLabs/Prometheus) - MIT-licensed local-first AI agent daemon (Python) and native desktop cockpit ([Beacon](https://github.com/OAraLabs/Beacon)) supporting local inference servers (llama.cpp, Ollama, vLLM) and cloud keys, with tool-call repair/GBNF grammars, SQLite lossless context + Markdown wiki, OAuth 2.1 MCP connectors, offline sandboxed HTML artifacts, and OS-enforced approval gates. ![GitHub Repo stars](https://img.shields.io/github/stars/OAraLabs/Prometheus?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
