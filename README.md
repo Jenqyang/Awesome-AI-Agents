@@ -134,6 +134,7 @@ Open-source Large Language Model (LLM) driven Multi-Agent that can automatically
 
 ![](./images/multi-agent.png)
 
+- [Autopilot](https://github.com/skill-hub-xyz/autopilot-oss) - The AI software factory: from ticket to production, with a human in the loop. One agent builds, another reviews. Self-hosted (MIT) web app that takes a Linear ticket to a merged pull request; runs with Docker Compose or Helm. ![GitHub Repo stars](https://img.shields.io/github/stars/skill-hub-xyz/autopilot-oss?style=social)
 - [kwant](https://github.com/alexsergivan/kwant) - Self-hosted team of bots in one Rust binary (AGPL-3.0): bots hand work to each other with @mentions, run scheduled or webhook routines, and ask before risky steps; works with your own model accounts or local models. ![GitHub Repo stars](https://img.shields.io/github/stars/alexsergivan/kwant?style=social)
 - [APX](https://github.com/agentprojectcontext/apx) - Open-source runtime for project-scoped agent teams with delegation, persistent local state, scheduled routines, an embedded browser, and messaging channels; supports local and external model providers. ![GitHub Repo stars](https://img.shields.io/github/stars/agentprojectcontext/apx?style=social)
 - [MetaGPT](https://github.com/geekan/MetaGPT) - 🌟 The Multi-Agent Framework: Given one line Requirement, return PRD, Design, Tasks, Repo ![GitHub Repo stars](https://img.shields.io/github/stars/geekan/MetaGPT?style=social)
