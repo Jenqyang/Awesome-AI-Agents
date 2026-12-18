@@ -520,6 +520,8 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [decision-model-leaderboard](https://github.com/huytieu/decision-model-leaderboard) - MIT-licensed benchmark and public leaderboard for small decision models (classifier-style LLM calls) on accuracy and latency, with a Claude Code merge-gate plugin and an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/huytieu/decision-model-leaderboard?style=social)
 - [skill-trigger](https://github.com/fonecc/skill-trigger) - Zero-dependency Node.js CLI to lint `SKILL.md` files, audit progressive-disclosure token budgets, detect multi-skill trigger collisions, and benchmark routing accuracy for Claude Code, Cursor, Codex, and Antigravity. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/fonecc/skill-trigger?style=social)
 
+- [FounderBench](https://github.com/cygaco/founderbench-rubric) - Open-source (MIT / CC-BY-4.0) clean-room benchmark and rubric for AI coding agents ([founderbench.ai](https://founderbench.ai/)) scoring end-to-end web app builds across build integrity, SSR discoverability, mobile UX, security headers, RLS/auth isolation, and Stripe webhook safety with a 45/100 hard security cap. ![GitHub Repo stars](https://img.shields.io/github/stars/cygaco/founderbench-rubric?style=social)
+
 ## Platforms/API
 
 Able to connect LLM with the real world.
