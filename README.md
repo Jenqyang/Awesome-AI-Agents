@@ -128,6 +128,8 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 - [Pots (pi-durable-bot)](https://github.com/Crokily/pi-durable-bot) - MIT self-hosted personal agent built on pi that works as a bot in Slack, Discord, Telegram, Microsoft Teams, Feishu/Lark, WeChat and WhatsApp, with bring-your-own model (subscription sign-in, API key or local model), computer use, scheduled routines, memory and crash recovery. ![GitHub Repo stars](https://img.shields.io/github/stars/Crokily/pi-durable-bot?style=social)
 - [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) - Self-hosted personal AI assistant in a single Rust binary that works with hosted or local models, answers across 30+ chat channels, and asks for approval before medium-risk actions. ![GitHub Repo stars](https://img.shields.io/github/stars/zeroclaw-labs/zeroclaw?style=social)
 
+- [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=social)
+
 ### Multi-Agent Task Solver Projects
 
 Open-source Large Language Model (LLM) driven Multi-Agent that can automatically solve various tasks.
