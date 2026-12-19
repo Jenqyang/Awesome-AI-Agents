@@ -474,6 +474,8 @@ Quickly build and customize agents.
 - [Astreus](https://github.com/astreus-ai/astreus) - TypeScript framework for building AI agents on Node.js 22+: per-agent persistent memory with vector search, a knowledge base for RAG (PostgreSQL with pgvector), graph workflows with dependencies and parallel steps, sub-agent delegation, plugin tools with JSON schema validation, and MCP tools. Works with OpenAI, Anthropic, Gemini, and Ollama. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/astreus-ai/astreus?style=social)
 - [Olano](https://github.com/olano-ai/olano) - Self-hosted Python runtime for a team of AI agents, with per-agent memory, tools, messaging channels, a scheduler, approval gates, a web dashboard, and MCP and A2A client/server support. ![GitHub Repo stars](https://img.shields.io/github/stars/olano-ai/olano?style=social)
 
+- [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) - Self-hosted Lean 4 workbench for developing proofs with AI agents. The local CLI replays proof attempts and checks them against the original statements. ![GitHub Repo stars](https://img.shields.io/github/stars/HuggingMath/theorem-os-harness?style=social)
+
 ## Benchmark/Evaluator
 
 Benchmarks to evaluate LLM-as-Agent across a variety of environments.
