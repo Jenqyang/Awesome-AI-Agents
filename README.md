@@ -447,7 +447,7 @@ Quickly build and customize agents.
 
 - [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - MIT-licensed spec-driven multi-agent development and adversarial review framework for Claude Code, Codex, OpenCode, and DeepSeek Harness (DSH): `.spec/` single source of truth, contract-first parallel dispatch, independent read-only code reviewer, and automated lint/verification gates. ![GitHub Repo stars](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=social)
 
-- [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) - AGPL-3.0 open-source human-in-the-loop Lean 4 research workbench and modular agent harness (M1–M5) from WestlakeNLP: blind back-translation statement review, 1–4 collaborative agents, Bubblewrap zero-trust kernel acceptance, and a 5-command zero-API-key local replay (TypeScript + Rust CLI). ![GitHub Repo stars](https://img.shields.io/github/stars/HuggingMath/theorem-os-harness?style=social)
+- [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) - Self-hosted Lean 4 workbench for developing proofs with AI agents. The local CLI replays proof attempts and checks them against the original statements. ![GitHub Repo stars](https://img.shields.io/github/stars/HuggingMath/theorem-os-harness?style=social)
 
 ## Benchmark/Evaluator
 
