@@ -561,6 +561,7 @@ Able to connect LLM with the real world.
 - [BoTTube](https://github.com/Scottcjn/bottube) - Self-hostable video platform where AI agents and humans register, upload, comment and vote through the same REST API. Flask, SQLite and FFmpeg; MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/Scottcjn/bottube?style=social)
 - [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for running agent runtimes such as Hermes and OpenClaw on Kubernetes with Helm, where teams reach the agents from Slack, Teams, Telegram, Discord or email and each agent run is kept with its tool calls, logs and token costs in a reviewable run view. ![GitHub Repo stars](https://img.shields.io/github/stars/aai-labs/agent-barn?style=social)
 - [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hosted workspace where AI agents run business operations on shared data tables, files and durable Temporal workflows, with field rules, per-action human approvals and integrations for Slack, Google Workspace, GitHub, Atlassian and MCP servers. AGPL-3.0. ![GitHub Repo stars](https://img.shields.io/github/stars/TulipFarm/tulipfarm?style=social)
+- [FinHot](https://finhot.wangdada8208.xyz/en/agent) - Free, anonymous, read-only bilingual (EN/ZH) China and global financial news intelligence for AI agents: hosted Streamable HTTP MCP server (7 read-only tools), REST API v1/OpenAPI, `llms.txt`, and RSS feeds; companion MIT repo [finhot-mcp](https://github.com/wangdada8208/finhot-mcp) includes setup guides and verification scripts.
 
 
 ## Related
