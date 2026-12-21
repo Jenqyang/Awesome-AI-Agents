@@ -383,6 +383,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) - MIT-licensed Agent Skill for Claude and ChatGPT that guides the assistant in drafting a plain-language owner update from a property management month-end export and instructs it to stop and report when the stated totals do not reconcile; an optional local script checks the arithmetic. ![GitHub Repo stars](https://img.shields.io/github/stars/Sokage-AI/owner-statement-agent?style=social)
 - [GABBE](https://github.com/andreibesleaga/GABBE) - Open-source kit of agent skills, templates and guides that installs into Claude Code, Cursor, Copilot, Codex, Gemini and other coding agents; work is spec-driven and each lifecycle phase ends at a gate, six of them human approvals. Apache-2.0 code, CC-BY-SA-4.0 content. ![GitHub Repo stars](https://img.shields.io/github/stars/andreibesleaga/GABBE?style=social)
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for Claude Code, Codex, and Cursor: 4 zero-key local checks (16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, SSR meta/JSON-LD/HTML structure) plus optional SupaSEO cloud GEO tools.
+
 ## Frameworks
 
 Quickly build and customize agents.
