@@ -581,6 +581,7 @@ Able to connect LLM with the real world.
 - [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for running agent runtimes such as Hermes and OpenClaw on Kubernetes with Helm, where teams reach the agents from Slack, Teams, Telegram, Discord or email and each agent run is kept with its tool calls, logs and token costs in a reviewable run view. ![GitHub Repo stars](https://img.shields.io/github/stars/aai-labs/agent-barn?style=social)
 - [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hosted workspace where AI agents run business operations on shared data tables, files and durable Temporal workflows, with field rules, per-action human approvals and integrations for Slack, Google Workspace, GitHub, Atlassian and MCP servers. AGPL-3.0. ![GitHub Repo stars](https://img.shields.io/github/stars/TulipFarm/tulipfarm?style=social)
 - [Manifest](https://github.com/mnfst/llm-gateway) - Self-hosted LLM gateway that gives agents one endpoint compatible with the OpenAI and Anthropic APIs, with model routing, fallbacks between providers, a spending limit per key and a log of every request. ![GitHub Repo stars](https://img.shields.io/github/stars/mnfst/llm-gateway?style=social)
+- [Ranch](https://github.com/CleanSlice/ranch) - Self-hosted platform that runs AI agents as pods on Kubernetes, with agent templates, per-agent tools, files, secrets and knowledge, access control, and usage and cost tracking. ![GitHub Repo stars](https://img.shields.io/github/stars/CleanSlice/ranch?style=social)
 
 
 ## Related
