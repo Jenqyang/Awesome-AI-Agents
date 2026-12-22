@@ -252,6 +252,7 @@ Exploring endless possibilities with open-source agent social simulation.
 
 ### Tools
 
+- [CRMforAgents.ai](https://crmforagents.ai) - AI-native CRM built for AI agents with per-agent API keys, scoped permissions, approval gates for risky changes, full change history, MCP server, and REST API.
 - [Fresh-State](https://github.com/nazeeh111/Fresh-State) - MIT-licensed persistent Python workspace for coding agents that checks saved results against changing files before reuse and edits. ![GitHub Repo stars](https://img.shields.io/github/stars/nazeeh111/Fresh-State?style=social)
 - [Knovum](https://github.com/madebyzan/knovum) - MIT-licensed desktop knowledge workspace for macOS and Windows whose built-in agent runs on LangGraph and deepagents; local transcription with speaker labels, offline search over notes, PDFs and recordings, answers cite the source passage, and a loopback MCP server lets outside agents query a workspace read-only. ![GitHub Repo stars](https://img.shields.io/github/stars/madebyzan/knovum?style=social)
 - [Caprock](https://github.com/dspv/caprock) - Desktop app that runs Claude Code, Codex, OpenCode and Gemini CLI side by side and shows an estimated cost of each session and pull request, based on published API rates (not invoiced charges). Local. Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/dspv/caprock?style=social)
