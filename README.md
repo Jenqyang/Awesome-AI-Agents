@@ -541,6 +541,8 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 
 ## Platforms/API
 
+- [CXRove](https://www.cxrove.com/) - 24/7 AI voice receptionists, phone number provisioning, website chat widgets, email auto-responders, and hosted Streamable HTTP MCP v2 server ([GitHub MCP](https://github.com/amitcis-droid/cxrove-mcp)) ![GitHub Repo stars](https://img.shields.io/github/stars/amitcis-droid/cxrove-mcp?style=social)
+
 Able to connect LLM with the real world.
 
 ![](./images/system_design.png)
