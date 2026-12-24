@@ -132,6 +132,7 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 - [CraftBot](https://github.com/CraftOS-dev/CraftBot) - MIT-licensed, self-hosted general AI agent that plans and carries out tasks, builds and runs small apps (Agent Apps) it can operate, keeps memory, and supports MCP servers and skills; works with your own model key or local models via Ollama. ![GitHub Repo stars](https://img.shields.io/github/stars/CraftOS-dev/CraftBot?style=social)
 
 - [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=social)
+- [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) - Apache-2.0 Windows desktop agent with a built-in Chromium browser that the user and agent share, multi-turn Goals with completion criteria and stop times, an MCP client and server, and editable runtime instructions; runs on signed-in Codex or Claude Code CLIs, cloud APIs, or local models (llama.cpp, Ollama, LM Studio). ![GitHub Repo stars](https://img.shields.io/github/stars/MoonlightClarity/BLACKICE?style=social)
 
 ### Multi-Agent Task Solver Projects
 
