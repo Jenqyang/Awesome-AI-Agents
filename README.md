@@ -132,6 +132,7 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 - [CraftBot](https://github.com/CraftOS-dev/CraftBot) - MIT-licensed, self-hosted general AI agent that plans and carries out tasks, builds and runs small apps (Agent Apps) it can operate, keeps memory, and supports MCP servers and skills; works with your own model key or local models via Ollama. ![GitHub Repo stars](https://img.shields.io/github/stars/CraftOS-dev/CraftBot?style=social)
 
 - [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=social)
+- [Jester](https://github.com/Projectmonetspace/Jester) - Open-source assistant that sees the screen and operates Windows, Linux, macOS and Android, using any hosted or local model, with approvals before it sends, deletes or buys.
 
 ### Multi-Agent Task Solver Projects
 
