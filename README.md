@@ -538,6 +538,7 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [decision-model-leaderboard](https://github.com/huytieu/decision-model-leaderboard) - MIT-licensed benchmark and public leaderboard for small decision models (classifier-style LLM calls) on accuracy and latency, with a Claude Code merge-gate plugin and an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/huytieu/decision-model-leaderboard?style=social)
 - [skill-trigger](https://github.com/fonecc/skill-trigger) - Zero-dependency Node.js CLI to lint `SKILL.md` files, audit progressive-disclosure token budgets, detect multi-skill trigger collisions, and benchmark routing accuracy for Claude Code, Cursor, Codex, and Antigravity. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/fonecc/skill-trigger?style=social)
 - [SpecBench](https://github.com/WecoAI/SpecBench) - Measures reward hacking in coding agents by comparing pass rates on visible tests of individual features and held-out tests that combine them. ![GitHub Repo stars](https://img.shields.io/github/stars/WecoAI/SpecBench?style=social)
+- [opsgym](https://github.com/skelf-labs/opsgym) - Seeded scheduling, routing, packing and plan-repair tasks for LLM agents, scored exactly against a solver-proven optimum with no judge model; ships TRL, OpenEnv, verifiers and Inspect AI interfaces. ![GitHub Repo stars](https://img.shields.io/github/stars/skelf-labs/opsgym?style=social)
 
 ## Platforms/API
 
