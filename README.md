@@ -399,6 +399,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [AION](https://github.com/ztxtech/aion) - MIT-licensed time-series research harness for AI coding agents: local forecast audits, leakage and evaluation-consistency checks, Orca worker dispatch, and independent review packets. ![GitHub Repo stars](https://img.shields.io/github/stars/ztxtech/aion?style=social)
 - [GMV E-Commerce Skills](https://github.com/gmvdotdev/skills) - MIT-licensed `SKILL.md` workflows and offline local audit scripts for coding agents covering Schema.org JSON-LD validation, GA4/UTM reconciliation, Google/Meta shopping feed QA, Amazon 249-byte keyword compliance, profit/ROAS analysis, ABC inventory planning, and PDP conversion teardowns. ![GitHub Repo stars](https://img.shields.io/github/stars/gmvdotdev/skills?style=social)
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for Claude Code, Codex, and Cursor: 4 zero-key local checks (16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, SSR meta/JSON-LD/HTML structure) plus optional SupaSEO cloud GEO tools.
+
 ## Frameworks
 
 Quickly build and customize agents.
