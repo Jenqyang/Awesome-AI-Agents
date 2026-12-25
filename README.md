@@ -413,6 +413,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [GMV E-Commerce Skills](https://github.com/gmvdotdev/skills) - MIT-licensed `SKILL.md` workflows and offline local audit scripts for coding agents covering Schema.org JSON-LD validation, GA4/UTM reconciliation, Google/Meta shopping feed QA, Amazon 249-byte keyword compliance, profit/ROAS analysis, ABC inventory planning, and PDP conversion teardowns. ![GitHub Repo stars](https://img.shields.io/github/stars/gmvdotdev/skills?style=social)
 - [contract-guard](https://github.com/chaladshop/contract-guard) - Zero-dependency MIT Python CLI, runtime `@contract` library, and stdio MCP server that detects AI coding agents weakening CI tests (`assert True`, skipped tests, deleted edge-case assertions) via AST and git-diff analysis. ![GitHub Repo stars](https://img.shields.io/github/stars/chaladshop/contract-guard?style=social)
 
+- [9RouterX](https://github.com/yanstd888/9routerx) - MIT-licensed single-binary Go self-hosted LLM gateway and token saver with an embedded dashboard, routing across 416 provider entries (including 248 free models) behind OpenAI- and Anthropic-compatible endpoints. ![GitHub Repo stars](https://img.shields.io/github/stars/yanstd888/9routerx?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
