@@ -538,6 +538,7 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [decision-model-leaderboard](https://github.com/huytieu/decision-model-leaderboard) - MIT-licensed benchmark and public leaderboard for small decision models (classifier-style LLM calls) on accuracy and latency, with a Claude Code merge-gate plugin and an MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/huytieu/decision-model-leaderboard?style=social)
 - [skill-trigger](https://github.com/fonecc/skill-trigger) - Zero-dependency Node.js CLI to lint `SKILL.md` files, audit progressive-disclosure token budgets, detect multi-skill trigger collisions, and benchmark routing accuracy for Claude Code, Cursor, Codex, and Antigravity. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/fonecc/skill-trigger?style=social)
 - [SpecBench](https://github.com/WecoAI/SpecBench) - Measures reward hacking in coding agents by comparing pass rates on visible tests of individual features and held-out tests that combine them. ![GitHub Repo stars](https://img.shields.io/github/stars/WecoAI/SpecBench?style=social)
+- [evalFrameworks](https://github.com/nbajpai-code/evalFrameworks) - MIT-licensed AI & Agentic Evaluation handbook, comparison matrix, starter recipes (Promptfoo, DeepEval, RAGAS, Inspect AI, Phoenix, Langfuse), and zero-API-key offline CI eval harness with ordered tool-trajectory, p95 latency, JSON schema, and policy violation gates. ![GitHub Repo stars](https://img.shields.io/github/stars/nbajpai-code/evalFrameworks?style=social)
 
 ## Platforms/API
 
