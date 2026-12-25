@@ -135,6 +135,7 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 
 - [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=social)
 - [AppMageOS](https://github.com/appmageos/appmageos) - GPL-3.0 Linux desktop OS with a built-in assistant that operates the desktop and its apps by voice or text, with modes that ask before each change, add a second-model check per step, or only read. Model-agnostic: hosted service, your own API account, or a local model. ![GitHub Repo stars](https://img.shields.io/github/stars/appmageos/appmageos?style=social)
+- [Kalino](https://github.com/anycua/kalino) - Desktop agent that uses spoken instructions and screenshots to click and type on macOS and Linux X11. It can replan when the user changes the request mid-task. ![GitHub Repo stars](https://img.shields.io/github/stars/anycua/kalino?style=social)
 
 ### Multi-Agent Task Solver Projects
 
