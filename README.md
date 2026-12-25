@@ -398,6 +398,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [AION](https://github.com/ztxtech/aion) - MIT-licensed time-series research harness for AI coding agents: local forecast audits, leakage and evaluation-consistency checks, Orca worker dispatch, and independent review packets. ![GitHub Repo stars](https://img.shields.io/github/stars/ztxtech/aion?style=social)
 - [GMV E-Commerce Skills](https://github.com/gmvdotdev/skills) - MIT-licensed `SKILL.md` workflows and offline local audit scripts for coding agents covering Schema.org JSON-LD validation, GA4/UTM reconciliation, Google/Meta shopping feed QA, Amazon 249-byte keyword compliance, profit/ROAS analysis, ABC inventory planning, and PDP conversion teardowns. ![GitHub Repo stars](https://img.shields.io/github/stars/gmvdotdev/skills?style=social)
 
+- [OAra Prometheus](https://github.com/OAraLabs/Prometheus) - MIT-licensed local-first AI agent daemon (Python) and native desktop cockpit ([Beacon](https://github.com/OAraLabs/Beacon)) supporting local inference servers (llama.cpp, Ollama, vLLM) and cloud keys, with tool-call repair/GBNF grammars, SQLite lossless context + Markdown wiki, OAuth 2.1 MCP connectors, offline sandboxed HTML artifacts, and OS-enforced approval gates. ![GitHub Repo stars](https://img.shields.io/github/stars/OAraLabs/Prometheus?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
