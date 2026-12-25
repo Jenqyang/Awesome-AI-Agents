@@ -217,6 +217,7 @@ Open-source Large Language Model (LLM) driven Multi-Agent that can automatically
 - [MutuCode](https://github.com/NeoHotaru/mutucode) - Local visual DAG workbench for multi-agent coding and single-node multi-model council debate across 17 local coding CLIs and APIs, with mid-run steering, auto-cascade pipelines, and per-node Git worktree isolation. ![GitHub Repo stars](https://img.shields.io/github/stars/NeoHotaru/mutucode?style=social)
 - [pi-n](https://github.com/zhexusun10/pi-n) - Local coding workbench powered by Pi. It trims duplicate tool descriptions and uses a Rust scheduler to run Pi agents in parallel, passing code changes through Git workspaces without a supervisor model in the execution loop. ![GitHub Repo stars](https://img.shields.io/github/stars/zhexusun10/pi-n?style=social)
 - [Savrion](https://github.com/savrion-app/savrion) - Desktop app that runs coding agents such as Claude Code, Codex and OpenCode side by side, each task in its own copy of the project, with a warning when two tasks change the same lines. ![GitHub Repo stars](https://img.shields.io/github/stars/savrion-app/savrion?style=social)
+- [BoxZ Office](https://github.com/Atomheart-Father/BOXZ-Office) - MIT-licensed macOS app and local service that gives sessions in Claude Code, Codex, OpenCode, Pi, Antigravity and DeepSeek Harness lasting project roles, agent-to-agent messages, and a shared record of jobs, versions and reviews. ![GitHub Repo stars](https://img.shields.io/github/stars/Atomheart-Father/BOXZ-Office?style=social)
 
 ### Agent Society Simulation
 
