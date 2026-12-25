@@ -412,6 +412,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [AION](https://github.com/ztxtech/aion) - MIT-licensed time-series research harness for AI coding agents: local forecast audits, leakage and evaluation-consistency checks, Orca worker dispatch, and independent review packets. ![GitHub Repo stars](https://img.shields.io/github/stars/ztxtech/aion?style=social)
 - [GMV E-Commerce Skills](https://github.com/gmvdotdev/skills) - MIT-licensed `SKILL.md` workflows and offline local audit scripts for coding agents covering Schema.org JSON-LD validation, GA4/UTM reconciliation, Google/Meta shopping feed QA, Amazon 249-byte keyword compliance, profit/ROAS analysis, ABC inventory planning, and PDP conversion teardowns. ![GitHub Repo stars](https://img.shields.io/github/stars/gmvdotdev/skills?style=social)
 - [contract-guard](https://github.com/chaladshop/contract-guard) - Zero-dependency MIT Python CLI, runtime `@contract` library, and stdio MCP server that detects AI coding agents weakening CI tests (`assert True`, skipped tests, deleted edge-case assertions) via AST and git-diff analysis. ![GitHub Repo stars](https://img.shields.io/github/stars/chaladshop/contract-guard?style=social)
+- [Gitika](https://github.com/pantafive/gitika) - MIT-licensed macOS menu bar app with an MCP server that wakes idle Claude Code and Codex sessions when the GitHub pull request they work on gets a review, a comment or a failed check. ![GitHub Repo stars](https://img.shields.io/github/stars/pantafive/gitika?style=social)
 
 ## Frameworks
 
