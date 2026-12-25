@@ -632,6 +632,8 @@ Able to connect LLM with the real world.
 - [Agent Inboxes](https://agentinboxes.dev/) - Directory of 56 email and identity tools for AI agents (agent inboxes, inbound routing, transactional APIs, self-hosted mail servers), with feature tags taken from vendor docs and a dated site check on each listing.
 - [Context Retention Under Automatic Compaction](https://agentprobe.dev/lab/context-retention-under-automatic-compaction/) - Case study tracing which facts and user requirements survived compaction during a simulated incident investigation, with recorded requests and offline replay instructions.
 
+- [How do you throw something at an agent for nine hours?](https://notesfromtheloop.com/blog/how-do-you-throw-something-at-an-agent-for-nine-hours/) - Case study of a 26-hour autonomous Hermes Agent sprint that worked through 42 Kanban cards and shipped nine features, with a public defect ledger and $7.59 in model usage.
+
 ## Reference Repo
 
 - [awesome-llm-powered-agent](https://github.com/hyp1231/awesome-llm-powered-agent) - Awesome things about LLM-powered agents. Papers / Repos / Blogs / ...
