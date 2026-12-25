@@ -250,6 +250,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [zer0dex](https://github.com/hermes-labs-ai/zer0dex) - Local dual-layer memory pattern for AI agents: a compact, human-readable markdown index paired with semantic retrieval from a local vector store, queried before each message. For cross-project recall where flat memory files or vector-only RAG fall short. ![GitHub Repo stars](https://img.shields.io/github/stars/hermes-labs-ai/zer0dex?style=social)
 - [True MoA](https://github.com/sovergarden-dev/trueMoA) - MIT-licensed in-process Mixture-of-Agents reliability plugin for Hermes Agent that enforces fail-closed advisor verification, warm-pinned backup failover, broken-advisory cache purging, and an opt-in Strategic Advisor checkpoint mode. ![GitHub Repo stars](https://img.shields.io/github/stars/sovergarden-dev/trueMoA?style=social)
 
+- [Inite Brain](https://github.com/inite-ai/inite-brain-service) - Open-source bitemporal memory layer for LLM agents. Knowledge graph with facts/episodes/procedural tiers, hybrid retrieval, conflict resolution. MCP server, AGPL-3.0.
 ### Tools
 
 - [Fresh-State](https://github.com/nazeeh111/Fresh-State) - MIT-licensed persistent Python workspace for coding agents that checks saved results against changing files before reuse and edits. ![GitHub Repo stars](https://img.shields.io/github/stars/nazeeh111/Fresh-State?style=social)
