@@ -599,7 +599,7 @@ Able to connect LLM with the real world.
 - [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hosted workspace where AI agents run business operations on shared data tables, files and durable Temporal workflows, with field rules, per-action human approvals and integrations for Slack, Google Workspace, GitHub, Atlassian and MCP servers. AGPL-3.0. ![GitHub Repo stars](https://img.shields.io/github/stars/TulipFarm/tulipfarm?style=social)
 - [Manifest](https://github.com/mnfst/llm-gateway) - Self-hosted LLM gateway that gives agents one endpoint compatible with the OpenAI and Anthropic APIs, with model routing, fallbacks between providers, a spending limit per key and a log of every request. ![GitHub Repo stars](https://img.shields.io/github/stars/mnfst/llm-gateway?style=social)
 - [Ranch](https://github.com/CleanSlice/ranch) - Self-hosted platform that runs AI agents as pods on Kubernetes, with agent templates, per-agent tools, files, secrets and knowledge, access control, and usage and cost tracking. ![GitHub Repo stars](https://img.shields.io/github/stars/CleanSlice/ranch?style=social)
-
+- [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) - Apache-2.0 local LLM inference server for Apple Silicon, built on MLX, with OpenAI- and Anthropic-compatible APIs and tool-call parsing so coding agents such as Claude Code, Codex and OpenCode can run on local models. ![GitHub Repo stars](https://img.shields.io/github/stars/raullenchai/Rapid-MLX?style=social)
 
 ## Related
 
