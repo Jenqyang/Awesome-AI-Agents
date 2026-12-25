@@ -135,6 +135,7 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 
 - [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=social)
 - [AppMageOS](https://github.com/appmageos/appmageos) - GPL-3.0 Linux desktop OS with a built-in assistant that operates the desktop and its apps by voice or text, with modes that ask before each change, add a second-model check per step, or only read. Model-agnostic: hosted service, your own API account, or a local model. ![GitHub Repo stars](https://img.shields.io/github/stars/appmageos/appmageos?style=social)
+- [Research Partner](https://github.com/mhngu23/research-partner-agent) - MIT-licensed self-hosted bot for Discord and Slack, built on the Claude Agent SDK, that reviews a research paper draft, looks up each cited reference in Crossref, DataCite, OpenAlex and arXiv, and re-reviews a revision against its earlier review. ![GitHub Repo stars](https://img.shields.io/github/stars/mhngu23/research-partner-agent?style=social)
 
 ### Multi-Agent Task Solver Projects
 
