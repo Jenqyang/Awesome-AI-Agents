@@ -133,6 +133,8 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 
 - [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=social)
 
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Apache-2.0 open-source Android app running native ARM64 Codex CLI alongside an on-device background VirtualDisplay GUI automation engine (Set-of-Mark visual grounding, 1-tap Shizuku/Wireless ADB, and BYOK multi-model switching). ![GitHub Repo stars](https://img.shields.io/github/stars/chongyangzhang92-hub/codex-go?style=social)
+
 ### Multi-Agent Task Solver Projects
 
 Open-source Large Language Model (LLM) driven Multi-Agent that can automatically solve various tasks.
