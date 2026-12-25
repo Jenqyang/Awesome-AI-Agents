@@ -132,6 +132,7 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 - [CraftBot](https://github.com/CraftOS-dev/CraftBot) - MIT-licensed, self-hosted general AI agent that plans and carries out tasks, builds and runs small apps (Agent Apps) it can operate, keeps memory, and supports MCP servers and skills; works with your own model key or local models via Ollama. ![GitHub Repo stars](https://img.shields.io/github/stars/CraftOS-dev/CraftBot?style=social)
 
 - [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=social)
+- [OpenDive](https://github.com/tony-sha/opendive) - MIT-licensed native macOS 14+ (Apple Silicon) desktop agent combining a Swift `ScreenCaptureKit`/`AXUIElement`/`CGEvent` bridge, 4-channel hybrid execution acceleration, `AVAudioEngine` 24kHz live voice companion, local `0600` SQLite memory, MCP stdio client and 12-tool server, multi-provider support (OpenAI, Anthropic, Gemini, Qwen, DeepSeek), and an offline eval suite (`npm run eval`). ![GitHub Repo stars](https://img.shields.io/github/stars/tony-sha/opendive?style=social)
 
 ### Multi-Agent Task Solver Projects
 
