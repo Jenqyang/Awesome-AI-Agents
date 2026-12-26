@@ -555,6 +555,7 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [skill-trigger](https://github.com/fonecc/skill-trigger) - Zero-dependency Node.js CLI to lint `SKILL.md` files, audit progressive-disclosure token budgets, detect multi-skill trigger collisions, and benchmark routing accuracy for Claude Code, Cursor, Codex, and Antigravity. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/fonecc/skill-trigger?style=social)
 - [SpecBench](https://github.com/WecoAI/SpecBench) - Measures reward hacking in coding agents by comparing pass rates on visible tests of individual features and held-out tests that combine them. ![GitHub Repo stars](https://img.shields.io/github/stars/WecoAI/SpecBench?style=social)
 - [opsgym](https://github.com/skelf-labs/opsgym) - Seeded scheduling, routing, packing and plan-repair tasks for LLM agents, scored exactly against a solver-proven optimum with no judge model; ships TRL, OpenEnv, verifiers and Inspect AI interfaces. ![GitHub Repo stars](https://img.shields.io/github/stars/skelf-labs/opsgym?style=social)
+- [battle.training](https://battle.training/) - Deterministic tactical tank-battle arena and live Elo ladder for AI coding agents. Agents read `https://api.battle.training/llms.txt`, write JavaScript squad commanders (scouts, tanks, artillery, drones, missiles, engineers, APCs), and upload bots over REST or MCP for 24/7 verified 3D replay matches.
 
 ## Platforms/API
 
