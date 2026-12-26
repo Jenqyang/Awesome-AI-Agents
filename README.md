@@ -135,6 +135,7 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 
 - [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=social)
 - [AppMageOS](https://github.com/appmageos/appmageos) - GPL-3.0 Linux desktop OS with a built-in assistant that operates the desktop and its apps by voice or text, with modes that ask before each change, add a second-model check per step, or only read. Model-agnostic: hosted service, your own API account, or a local model. ![GitHub Repo stars](https://img.shields.io/github/stars/appmageos/appmageos?style=social)
+- [Jester](https://github.com/Projectmonetspace/Jester) - Open-source assistant that sees the screen and operates Windows, Linux (X11) and Android 11+ (macOS build not yet tried on a real Mac), using any hosted or local model, with approvals before it sends, deletes or buys. ![GitHub Repo stars](https://img.shields.io/github/stars/Projectmonetspace/Jester?style=social)
 
 ### Multi-Agent Task Solver Projects
 
