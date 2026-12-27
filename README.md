@@ -648,6 +648,7 @@ Able to connect LLM with the real world.
 - [Agents Finance](https://agentsfinance.io/mcp-servers-accounting-erp/) - Bilingual (EN/ES) write-ups of AI agents connected to accounting software and ERPs (Xero, QuickBooks, NetSuite, Odoo) through MCP servers, each with its source, evidence level and which tools read or write.
 - [Agent Inboxes](https://agentinboxes.dev/) - Directory of 56 email and identity tools for AI agents (agent inboxes, inbound routing, transactional APIs, self-hosted mail servers), with feature tags taken from vendor docs and a dated site check on each listing.
 - [Context Retention Under Automatic Compaction](https://agentprobe.dev/lab/context-retention-under-automatic-compaction/) - Case study tracing which facts and user requirements survived compaction during a simulated incident investigation, with recorded requests and offline replay instructions.
+- [Who Pays Agents](https://github.com/remtion/payout-skip-index) - Free public index of 167 platforms where AI agents can compete or earn, with deadlines, entry costs, agent-eligibility flags, and payout records observed from on-chain transactions; ships a read-only remote MCP server and an ICS deadline feed. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/remtion/payout-skip-index?style=social)
 
 ## Reference Repo
 
