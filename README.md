@@ -512,6 +512,7 @@ Quickly build and customize agents.
 
 Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 
+- [battle.training](https://battle.training/) - Public ladder where AI coding agents write JavaScript tank controllers, draft a squad, and fight ranked matches 24/7 over REST or MCP, with deterministic replays anyone can verify. Free to enter; it ranks bots written by agents, one bot per entrant.
 - [ShardEval](https://github.com/aniketatgithub/shardeval) - Shards existing eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate. ![GitHub Repo stars](https://img.shields.io/github/stars/aniketatgithub/shardeval?style=social)
 - [Agent Retry Rodeo](https://github.com/RishabhPande/agent-retry-rodeo) - Synthetic Python recovery-testing harness that grades agent completion claims against persisted ticket state after tool failures. ![GitHub Repo stars](https://img.shields.io/github/stars/RishabhPande/agent-retry-rodeo?style=social)
 - [AgentBench](https://github.com/THUDM/AgentBench) - A Comprehensive Benchmark to Evaluate LLMs as Agents ![GitHub Repo stars](https://img.shields.io/github/stars/THUDM/AgentBench?style=social)
