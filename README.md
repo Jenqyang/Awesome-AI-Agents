@@ -603,6 +603,8 @@ Able to connect LLM with the real world.
 
 ## Related
 
+- [n8n TikTok Shop Automation Workflows](https://github.com/JanineZheng/n8n-tiktok-shop-workflows) - MIT-licensed n8n workflow templates, OpenAPI 3.1 (v1.15.0) guides, and an agent SKILL.md for multi-account TikTok Shop publishing (videos & 1-15 image carousels), comment auto-replies, affiliate order pipelines, and Spark Ads authorization code renewal. ![GitHub Repo stars](https://img.shields.io/github/stars/JanineZheng/n8n-tiktok-shop-workflows?style=social)
+
 ### Survey
 
 - [A Survey on Large Language Model based Autonomous Agents](https://github.com/Paitesanshi/LLM-Agent-Survey) <a href='https://arxiv.org/abs/2308.11432'><img src='https://img.shields.io/badge/Paper-PDF-red'></a>
