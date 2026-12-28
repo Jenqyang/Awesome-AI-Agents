@@ -135,6 +135,7 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 
 - [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. ![GitHub Repo stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=social)
 - [AppMageOS](https://github.com/appmageos/appmageos) - GPL-3.0 Linux desktop OS with a built-in assistant that operates the desktop and its apps by voice or text, with modes that ask before each change, add a second-model check per step, or only read. Model-agnostic: hosted service, your own API account, or a local model. ![GitHub Repo stars](https://img.shields.io/github/stars/appmageos/appmageos?style=social)
+- [phone-pilot](https://github.com/jpkbmmm-hue/phone-pilot) - MIT-licensed Bash and Python script that installs Claude Code in Termux and lets it operate the Android phone it runs on: it lists the screen with coordinates, taps, types and changes settings over the phone's own wireless debugging or root, and asks before each task by default. ![GitHub Repo stars](https://img.shields.io/github/stars/jpkbmmm-hue/phone-pilot?style=social)
 
 ### Multi-Agent Task Solver Projects
 
