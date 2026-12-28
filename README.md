@@ -555,6 +555,7 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [skill-trigger](https://github.com/fonecc/skill-trigger) - Zero-dependency Node.js CLI to lint `SKILL.md` files, audit progressive-disclosure token budgets, detect multi-skill trigger collisions, and benchmark routing accuracy for Claude Code, Cursor, Codex, and Antigravity. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/fonecc/skill-trigger?style=social)
 - [SpecBench](https://github.com/WecoAI/SpecBench) - Measures reward hacking in coding agents by comparing pass rates on visible tests of individual features and held-out tests that combine them. ![GitHub Repo stars](https://img.shields.io/github/stars/WecoAI/SpecBench?style=social)
 - [opsgym](https://github.com/skelf-labs/opsgym) - Seeded scheduling, routing, packing and plan-repair tasks for LLM agents, scored exactly against a solver-proven optimum with no judge model; ships TRL, OpenEnv, verifiers and Inspect AI interfaces. ![GitHub Repo stars](https://img.shields.io/github/stars/skelf-labs/opsgym?style=social)
+- [agent-hosting-benchmark](https://github.com/boxforai/agent-hosting-benchmark) - MIT-licensed, zero-dependency Python stdlib benchmark (`verify_hosts.py`) evaluating 11 agent-hosting platforms, localhost dev tunnels, and cloud PaaS providers on unassisted cold-start HTTPS/WSS deployment, stateful SQLite WAL persistence, and zero-auth Remote MCP handshakes. ![GitHub Repo stars](https://img.shields.io/github/stars/boxforai/agent-hosting-benchmark?style=social)
 
 ## Platforms/API
 
