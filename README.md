@@ -603,6 +603,7 @@ Able to connect LLM with the real world.
 - [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hosted workspace where AI agents run business operations on shared data tables, files and durable Temporal workflows, with field rules, per-action human approvals and integrations for Slack, Google Workspace, GitHub, Atlassian and MCP servers. MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/TulipFarm/tulipfarm?style=social)
 - [Manifest](https://github.com/mnfst/llm-gateway) - Self-hosted LLM gateway that gives agents one endpoint compatible with the OpenAI and Anthropic APIs, with model routing, fallbacks between providers, a spending limit per key and a log of every request. ![GitHub Repo stars](https://img.shields.io/github/stars/mnfst/llm-gateway?style=social)
 - [Ranch](https://github.com/CleanSlice/ranch) - Self-hosted platform that runs AI agents as pods on Kubernetes, with agent templates, per-agent tools, files, secrets and knowledge, access control, and usage and cost tracking. ![GitHub Repo stars](https://img.shields.io/github/stars/CleanSlice/ranch?style=social)
+- [Olivares AI Community](https://github.com/olivaresai/olivares) - Self-hosted Linux server (AGPL-3.0) that runs coding agents such as Claude Code, Codex and OpenCode in sessions confined by the Linux kernel, can use local models served by Ollama, vLLM or llama.cpp, and keeps a hash-chained, signed audit record of what ran, checked with `olivares audit verify`. ![GitHub Repo stars](https://img.shields.io/github/stars/olivaresai/olivares?style=social)
 
 
 ## Related
