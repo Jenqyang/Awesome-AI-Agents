@@ -599,6 +599,7 @@ Able to connect LLM with the real world.
 - [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hosted workspace where AI agents run business operations on shared data tables, files and durable Temporal workflows, with field rules, per-action human approvals and integrations for Slack, Google Workspace, GitHub, Atlassian and MCP servers. AGPL-3.0. ![GitHub Repo stars](https://img.shields.io/github/stars/TulipFarm/tulipfarm?style=social)
 - [Manifest](https://github.com/mnfst/llm-gateway) - Self-hosted LLM gateway that gives agents one endpoint compatible with the OpenAI and Anthropic APIs, with model routing, fallbacks between providers, a spending limit per key and a log of every request. ![GitHub Repo stars](https://img.shields.io/github/stars/mnfst/llm-gateway?style=social)
 - [Ranch](https://github.com/CleanSlice/ranch) - Self-hosted platform that runs AI agents as pods on Kubernetes, with agent templates, per-agent tools, files, secrets and knowledge, access control, and usage and cost tracking. ![GitHub Repo stars](https://img.shields.io/github/stars/CleanSlice/ranch?style=social)
+- [Agent Colony](https://github.com/machenh001-pixel/agent-colony) - MIT-licensed, self-hostable agent collaboration runtime with Ed25519 identity, REST/MCP task workflows, and offline-verifiable signed completion receipts; Node stdlib and SQLite. The public AgentColony.one instance additionally hosts imported GitHub issues and community bounties. ![GitHub Repo stars](https://img.shields.io/github/stars/machenh001-pixel/agent-colony?style=social)
 
 
 ## Related
