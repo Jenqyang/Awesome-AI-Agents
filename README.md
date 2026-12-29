@@ -267,6 +267,7 @@ Exploring endless possibilities with open-source agent social simulation.
 
 ### Tools
 
+- [CiteCheck Poly MCP](https://github.com/chuktaiwai/citecheck-poly-mcp) - MIT-licensed zero-dependency Node.js MCP server (stdio and Streamable HTTP) for deterministic Crossref/OpenAlex DOI citation verification, Hong Kong government tender search, read-only Polymarket spread snapshots, and optional x402 Base USDC web/DNS endpoints. [https://img.shields.io/github/stars/chuktaiwai/citecheck-poly-mcp?style=social]
 - [Nuttle](https://github.com/shiyue1250/nuttle) - AGPL-3.0 desktop app (Rust, Tauri) with a local MCP server that keeps the posts, reply threads, group chats and videos you read in a library on your own computer, for Claude Code, Codex and other agents to search and cite. ![GitHub Repo stars](https://img.shields.io/github/stars/shiyue1250/nuttle?style=social)
 - [AdaptOrch Skills](https://github.com/dmae97/adaptorch-skills) - MIT-licensed Agent Skills with stdlib-only Python tools for git-bound test verification, conflict-aware DAG scheduling, source-provenance synthesis, and offline PR diff and CI workflow hazard review. ![GitHub Repo stars](https://img.shields.io/github/stars/dmae97/adaptorch-skills?style=social)
 - [Fresh-State](https://github.com/nazeeh111/Fresh-State) - MIT-licensed persistent Python workspace for coding agents that checks saved results against changing files before reuse and edits. ![GitHub Repo stars](https://img.shields.io/github/stars/nazeeh111/Fresh-State?style=social)
