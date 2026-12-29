@@ -18,6 +18,7 @@
     - [Survey](#survey)
     - [Paper-List Repo](#paper-list-repo)
     - [Blog](#blog)
+    - [Directories](#directories)
   - [Reference Repo](#reference-repo)
 
 ## Applications
@@ -648,7 +649,10 @@ Able to connect LLM with the real world.
 - [Agents Finance](https://agentsfinance.io/mcp-servers-accounting-erp/) - Bilingual (EN/ES) write-ups of AI agents connected to accounting software and ERPs (Xero, QuickBooks, NetSuite, Odoo) through MCP servers, each with its source, evidence level and which tools read or write.
 - [Agent Inboxes](https://agentinboxes.dev/) - Directory of 56 email and identity tools for AI agents (agent inboxes, inbound routing, transactional APIs, self-hosted mail servers), with feature tags taken from vendor docs and a dated site check on each listing.
 - [Context Retention Under Automatic Compaction](https://agentprobe.dev/lab/context-retention-under-automatic-compaction/) - Case study tracing which facts and user requirements survived compaction during a simulated incident investigation, with recorded requests and offline replay instructions.
-- [HarnessMap](https://harnessmap.dev) - Independent directory comparing AI coding harnesses, agents, IDEs, and MCP tools, with an MCP, Agent Skills, and AGENTS.md compatibility matrix and dated verification of each listing.
+
+### Directories
+
+- [HarnessMap](https://harnessmap.dev/) - Directory comparing AI coding harnesses, agents, IDEs, and MCP tools by support for MCP, Agent Skills, and AGENTS.md. See the [methodology](https://harnessmap.dev/methodology/) and the [2026-12-29 comparison snapshot](https://harnessmap.dev/data/2026-12-29/).
 
 ## Reference Repo
 
