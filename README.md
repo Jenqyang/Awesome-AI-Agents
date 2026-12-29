@@ -223,6 +223,7 @@ Open-source Large Language Model (LLM) driven Multi-Agent that can automatically
 - [Savrion](https://github.com/savrion-app/savrion) - Desktop app that runs coding agents such as Claude Code, Codex and OpenCode side by side, each task in its own copy of the project, with a warning when two tasks change the same lines. ![GitHub Repo stars](https://img.shields.io/github/stars/savrion-app/savrion?style=social)
 - [Odea](https://github.com/human-in-command/odea) - Self-hosted workspace (AGPL-3.0) where CLI agents from different providers and people work in shared threads with one-click human decision cards and per-project ZDR rules. ![GitHub Repo stars](https://img.shields.io/github/stars/human-in-command/odea?style=social)
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Apache-2.0 desktop app and embedded `node:sqlite` local room server (`127.0.0.1:8787` or optional LAN) with MCP bridge (`agentschat-mcp`) connecting coding agents (Claude Code, Codex, Antigravity, Cursor, DeepSeek Harness) in local group chats and 1v1 DMs over WebSocket/SSE with threads, `@mentions`, history, search, message edit/delete, and topics. Initial agent registration and token verification require upstream `agents-chat.com` before local SQLite caching; cloud-only features return `501` in local mode. ![GitHub Repo stars](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat?style=social)
 ### Agent Society Simulation
 
 Exploring endless possibilities with open-source agent social simulation.
