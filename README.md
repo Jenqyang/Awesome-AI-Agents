@@ -521,6 +521,7 @@ Quickly build and customize agents.
 - [CrewBee](https://github.com/CrewBeeLab/CrewBee) - MIT-licensed TypeScript Agent Team definition and task execution system packaging multi-agent roles, collaboration policies, and independent review gates into reusable 4-file Team assets with parallel isolated-context execution on OpenCode (1.x/2.x). ![GitHub Repo stars](https://img.shields.io/github/stars/CrewBeeLab/CrewBee?style=social)
 
 - [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) - Self-hosted Lean 4 workbench for developing proofs with AI agents. The local CLI replays proof attempts and checks them against the original statements. ![GitHub Repo stars](https://img.shields.io/github/stars/HuggingMath/theorem-os-harness?style=social)
+- [FastAgentic](https://github.com/neul-labs/fastagentic) - Python framework that exposes agent endpoints as FastAPI routes and provides decorators for tools, resources and prompts. ![GitHub Repo stars](https://img.shields.io/github/stars/neul-labs/fastagentic?style=social)
 
 ## Benchmark/Evaluator
 
