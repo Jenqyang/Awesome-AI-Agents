@@ -222,6 +222,7 @@ Open-source Large Language Model (LLM) driven Multi-Agent that can automatically
 - [pi-n](https://github.com/zhexusun10/pi-n) - Local coding workbench powered by Pi. It trims duplicate tool descriptions and uses a Rust scheduler to run Pi agents in parallel, passing code changes through Git workspaces without a supervisor model in the execution loop. ![GitHub Repo stars](https://img.shields.io/github/stars/zhexusun10/pi-n?style=social)
 - [Savrion](https://github.com/savrion-app/savrion) - Desktop app that runs coding agents such as Claude Code, Codex and OpenCode side by side, each task in its own copy of the project, with a warning when two tasks change the same lines. ![GitHub Repo stars](https://img.shields.io/github/stars/savrion-app/savrion?style=social)
 - [Odea](https://github.com/human-in-command/odea) - Self-hosted workspace (AGPL-3.0) where CLI agents from different providers and people work in shared threads with one-click human decision cards and per-project ZDR rules. ![GitHub Repo stars](https://img.shields.io/github/stars/human-in-command/odea?style=social)
+- [Dure](https://github.com/hebbianai/dure) - Apache-2.0 desktop, CLI, and iPhone workspace for running Claude Code, Codex, and Gemini CLI across isolated multi-account profiles on local machines and SSH servers, where a lead agent dispatches and coordinates worker agents and reports back. ![GitHub Repo stars](https://img.shields.io/github/stars/hebbianai/dure?style=social)
 
 ### Agent Society Simulation
 
