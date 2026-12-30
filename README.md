@@ -138,7 +138,9 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 - [AppMageOS](https://github.com/appmageos/appmageos) - GPL-3.0 Linux desktop OS with a built-in assistant that operates the desktop and its apps by voice or text, with modes that ask before each change, add a second-model check per step, or only read. Model-agnostic: hosted service, your own API account, or a local model. ![GitHub Repo stars](https://img.shields.io/github/stars/appmageos/appmageos?style=social)
 - [Skydive Linux](https://github.com/omerdeb/skydive-linux) - Apache-2.0 native Rust desktop assistant for KDE Plasma on Wayland with local Vulkan Whisper speech-to-text, AT-SPI accessibility actions, KWin FakeInput control, Ollama and BYO-provider support, and a stdio MCP server (`skydive-linux --mcp`). ![GitHub Repo stars](https://img.shields.io/github/stars/omerdeb/skydive-linux?style=social)
 
-### Multi-Agent Task Solver Projects
+- [Notchi](https://github.com/cyrus-cai/notchi) - Local-first personal AI for Mac with managed models or bring-your-own-key; agents work across your apps and files while you stay in control of consequential actions.
+
+  ### Multi-Agent Task Solver Projects
 
 Open-source Large Language Model (LLM) driven Multi-Agent that can automatically solve various tasks.
 
