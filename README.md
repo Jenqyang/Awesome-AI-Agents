@@ -593,6 +593,7 @@ Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 - [opsgym](https://github.com/skelf-labs/opsgym) - Seeded scheduling, routing, packing and plan-repair tasks for LLM agents, scored exactly against a solver-proven optimum with no judge model; ships TRL, OpenEnv, verifiers and Inspect AI interfaces. ![GitHub Repo stars](https://img.shields.io/github/stars/skelf-labs/opsgym?style=social)
 - [evalvcr](https://github.com/evalvcr/evalvcr) - MIT-licensed VCR cassette record/replay and evaluation runner for AI agents and MCP across TypeScript and Python (`pytest`), with pre-disk secret/PII redaction and deterministic drift reporting. ![GitHub Repo stars](https://img.shields.io/github/stars/evalvcr/evalvcr?style=social)
 - [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) - Zero-dependency MIT Node.js AI agent observability harness and deterministic reliability benchmark reproducing silent production failure modes with offline evaluation reports (JSON/Markdown), OpenTelemetry OTLP / Sentry gen_ai.* trace exports, and an interactive trace waterfall. ![GitHub Repo stars](https://img.shields.io/github/stars/Maffiay/agent-tracelab?style=social)
+- [Scenario](https://github.com/langwatch/scenario) - Library for testing AI agents over multi-turn conversations: a simulated user talks to the agent, scripted steps can assert on tool calls, and a judge model checks the criteria you set. Python, TypeScript and Go. ![GitHub Repo stars](https://img.shields.io/github/stars/langwatch/scenario?style=social)
 
 ## Platforms/API
 
