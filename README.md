@@ -425,6 +425,9 @@ Exploring endless possibilities with open-source agent social simulation.
 - [Agentic Film Set](https://github.com/PaddyMa/agentic-film-set) - MIT-licensed local app and MCP server where a filmmaker and a coding agent stage a scene in 3D: the agent places people, set and cameras as plain data, renders previs videos, answers notes marked on the picture, and tracks prompts and takes for video models the user connects. ![GitHub Repo stars](https://img.shields.io/github/stars/PaddyMa/agentic-film-set?style=social)
 - [contract-guard](https://github.com/chaladshop/contract-guard) - Zero-dependency MIT Python CLI, runtime `@contract` library, and stdio MCP server that detects AI coding agents weakening CI tests (`assert True`, skipped tests, deleted edge-case assertions) via AST and git-diff analysis. ![GitHub Repo stars](https://img.shields.io/github/stars/chaladshop/contract-guard?style=social)
 - [SOP.md](https://github.com/hooosberg/SOP.md) - MIT-licensed plain-text workflow contract, zero-dependency Python stdlib CLI/MCP server, and Agent Skill for Markdown SOP workflows: `run.yaml` resumes unfinished runs across sessions, and `trails.log` stores decaying outcome marks that steer later routing. ![GitHub Repo stars](https://img.shields.io/github/stars/hooosberg/SOP.md?style=social)
+- [AiSunStrategy Official US Financial & Prediction Markets MCP](https://github.com/bradsun163/aisunstrategy-mcp-apis) - Zero-dependency MIT Python library, 1-line uvx stdio MCP server, and hosted Apify/RapidAPI endpoints for Polymarket/Kalshi odds, daily US Treasury TGA liquidity, SEC EDGAR Form 4/13F/XBRL, and SAM.gov federal RFPs. ![GitHub Repo stars](https://img.shields.io/github/stars/bradsun163/aisunstrategy-mcp-apis?style=social)
+
+
 
 ## Frameworks
 
