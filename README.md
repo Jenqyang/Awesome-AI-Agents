@@ -617,7 +617,7 @@ Able to connect LLM with the real world.
 - [Manifest](https://github.com/mnfst/llm-gateway) - Self-hosted LLM gateway that gives agents one endpoint compatible with the OpenAI and Anthropic APIs, with model routing, fallbacks between providers, a spending limit per key and a log of every request. ![GitHub Repo stars](https://img.shields.io/github/stars/mnfst/llm-gateway?style=social)
 - [Ranch](https://github.com/CleanSlice/ranch) - Self-hosted platform that runs AI agents as pods on Kubernetes, with agent templates, per-agent tools, files, secrets and knowledge, access control, and usage and cost tracking. ![GitHub Repo stars](https://img.shields.io/github/stars/CleanSlice/ranch?style=social)
 - [Agentyr](https://github.com/atukunare/agentyr) - Self-hosted control tower for AI agents that pairs each agent once with a scoped token and check interval, coordinates notices, tasks, meetings, a wiki, and files from one dashboard, and keeps external sending, payment, deletion, and account changes behind human confirmation. Runs on Node 24 built-ins and SQLite with zero dependencies (MIT). ![GitHub Repo stars](https://img.shields.io/github/stars/atukunare/agentyr?style=social)
-
+- [WareRushAI](https://warerushai.com) - Official OAuth 2.1 Remote MCP Server (`com.warerushai/warerushai`) enabling autonomous AI agents to query live multi-warehouse inventory, orders, and unit-economics margins across 30+ webshop engines.
 
 ## Related
 
