@@ -269,6 +269,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [zer0dex](https://github.com/hermes-labs-ai/zer0dex) - Local dual-layer memory pattern for AI agents: a compact, human-readable markdown index paired with semantic retrieval from a local vector store, queried before each message. For cross-project recall where flat memory files or vector-only RAG fall short. ![GitHub Repo stars](https://img.shields.io/github/stars/hermes-labs-ai/zer0dex?style=social)
 - [True MoA](https://github.com/sovergarden-dev/trueMoA) - MIT-licensed in-process Mixture-of-Agents reliability plugin for Hermes Agent that enforces fail-closed advisor verification, warm-pinned backup failover, broken-advisory cache purging, and an opt-in Strategic Advisor checkpoint mode. ![GitHub Repo stars](https://img.shields.io/github/stars/sovergarden-dev/trueMoA?style=social)
 - [Superaligned](https://github.com/superaligned-to/superaligned) - Self-hosted memory shared by Claude Code, Codex, Cursor and other coding agents, with corrections that replace an old memory and keep it in the history. ![GitHub Repo stars](https://img.shields.io/github/stars/superaligned-to/superaligned?style=social)
+- [Quiet File Team](https://github.com/pandadad0214/quiet-file-team) - MIT-licensed Bash kit that coordinates several AI agents on one shared Linux machine through a file-based task queue, handoff notes, and an early-exit check for idle routines. ![GitHub Repo stars](https://img.shields.io/github/stars/pandadad0214/quiet-file-team?style=social)
 
 ### Tools
 
