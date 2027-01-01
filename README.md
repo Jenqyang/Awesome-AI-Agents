@@ -444,6 +444,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [SOP.md](https://github.com/hooosberg/SOP.md) - MIT-licensed plain-text workflow contract, zero-dependency Python stdlib CLI/MCP server, and Agent Skill for Markdown SOP workflows: `run.yaml` resumes unfinished runs across sessions, and `trails.log` stores decaying outcome marks that steer later routing. ![GitHub Repo stars](https://img.shields.io/github/stars/hooosberg/SOP.md?style=social)
 - [boxfork](https://github.com/mvplab-ai/boxfork) - Self-hosted Linux sandbox for AI agents, with file snapshots, fork and reset, and a CLI, SDKs, HTTP API and MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/mvplab-ai/boxfork?style=social)
 
+- [edgar-xray](https://github.com/aw3703/edgar-xray) - MIT-licensed local Agent Skill for coding agents that analyzes US equities from SEC EDGAR XBRL and HTML filings (10-K, 10-Q, 20-F, 8-K, DEF 14A, Form 4, Form 144, and SC 13D/13G) for financial statement reformulation, accounting-quality checks, and two-year filing comparison. ![GitHub Repo stars](https://img.shields.io/github/stars/aw3703/edgar-xray?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
