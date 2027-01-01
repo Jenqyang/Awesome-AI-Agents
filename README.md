@@ -441,6 +441,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [SOP.md](https://github.com/hooosberg/SOP.md) - MIT-licensed plain-text workflow contract, zero-dependency Python stdlib CLI/MCP server, and Agent Skill for Markdown SOP workflows: `run.yaml` resumes unfinished runs across sessions, and `trails.log` stores decaying outcome marks that steer later routing. ![GitHub Repo stars](https://img.shields.io/github/stars/hooosberg/SOP.md?style=social)
 - [boxfork](https://github.com/mvplab-ai/boxfork) - Self-hosted Linux sandbox for AI agents, with file snapshots, fork and reset, and a CLI, SDKs, HTTP API and MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/mvplab-ai/boxfork?style=social)
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for Claude Code, Codex, and Cursor: 4 zero-key local checks (16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, SSR meta/JSON-LD/HTML structure) plus optional SupaSEO cloud GEO tools.
+
 ## Frameworks
 
 Quickly build and customize agents.
