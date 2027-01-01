@@ -143,6 +143,8 @@ Open-source Large Language Model (LLM) driven autonomous agent that can automati
 - [Skydive Linux](https://github.com/omerdeb/skydive-linux) - Apache-2.0 native Rust desktop assistant for KDE Plasma on Wayland with local Vulkan Whisper speech-to-text, AT-SPI accessibility actions, KWin FakeInput control, Ollama and BYO-provider support, and a stdio MCP server (`skydive-linux --mcp`). ![GitHub Repo stars](https://img.shields.io/github/stars/omerdeb/skydive-linux?style=social)
 - [Reformed Agent](https://github.com/yungSNAT/reformed-agent) - MIT-licensed Rust port of Hermes Agent with CLI, Ratatui TUI, Tauri v2 desktop app, SQLite session state, subagents, MCP server/client, ACP and chat gateway, running without Python or Node.js. ![GitHub Repo stars](https://img.shields.io/github/stars/yungSNAT/reformed-agent?style=social)
 
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Apache-2.0 open-source Android app running native ARM64 Codex CLI alongside an on-device background VirtualDisplay GUI automation engine (Set-of-Mark visual grounding, 1-tap Shizuku/Wireless ADB, and BYOK multi-model switching). ![GitHub Repo stars](https://img.shields.io/github/stars/chongyangzhang92-hub/codex-go?style=social)
+
 ### Multi-Agent Task Solver Projects
 
 Open-source Large Language Model (LLM) driven Multi-Agent that can automatically solve various tasks.
