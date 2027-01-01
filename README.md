@@ -277,6 +277,7 @@ Exploring endless possibilities with open-source agent social simulation.
 
 ### Tools
 
+- [Loop City](https://github.com/dcblack87/LoopCity) - AGPL-3.0 self-hosted status view that draws running agents as a live city from events sent over HTTP or OpenTelemetry, showing which are working, stopped or waiting on a person. ![GitHub Repo stars](https://img.shields.io/github/stars/dcblack87/LoopCity?style=social)
 - [Holm](https://github.com/tony-sha/holm) - MIT-licensed macOS app that lets agents present diffs and screenshots in SwiftUI panels and receive selections and annotations through a local MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/tony-sha/holm?style=social)
 - [Nuttle](https://github.com/shiyue1250/nuttle) - AGPL-3.0 desktop app (Rust, Tauri) with a local MCP server that keeps the posts, reply threads, group chats and videos you read in a library on your own computer, for Claude Code, Codex and other agents to search and cite. ![GitHub Repo stars](https://img.shields.io/github/stars/shiyue1250/nuttle?style=social)
 - [AdaptOrch Skills](https://github.com/dmae97/adaptorch-skills) - MIT-licensed Agent Skills with stdlib-only Python tools for git-bound test verification, conflict-aware DAG scheduling, source-provenance synthesis, and offline PR diff and CI workflow hazard review. ![GitHub Repo stars](https://img.shields.io/github/stars/dmae97/adaptorch-skills?style=social)
