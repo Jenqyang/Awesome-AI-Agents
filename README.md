@@ -444,6 +444,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [SOP.md](https://github.com/hooosberg/SOP.md) - MIT-licensed plain-text workflow contract, zero-dependency Python stdlib CLI/MCP server, and Agent Skill for Markdown SOP workflows: `run.yaml` resumes unfinished runs across sessions, and `trails.log` stores decaying outcome marks that steer later routing. ![GitHub Repo stars](https://img.shields.io/github/stars/hooosberg/SOP.md?style=social)
 - [boxfork](https://github.com/mvplab-ai/boxfork) - Self-hosted Linux sandbox for AI agents, with file snapshots, fork and reset, and a CLI, SDKs, HTTP API and MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/mvplab-ai/boxfork?style=social)
 
+- [9RouterX](https://github.com/yanstd888/9routerx) - MIT-licensed single-binary Go self-hosted LLM gateway and token saver with an embedded dashboard, routing across multiple provider accounts behind OpenAI- and Anthropic-compatible endpoints. ![GitHub Repo stars](https://img.shields.io/github/stars/yanstd888/9routerx?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
