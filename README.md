@@ -441,6 +441,8 @@ Exploring endless possibilities with open-source agent social simulation.
 - [SOP.md](https://github.com/hooosberg/SOP.md) - MIT-licensed plain-text workflow contract, zero-dependency Python stdlib CLI/MCP server, and Agent Skill for Markdown SOP workflows: `run.yaml` resumes unfinished runs across sessions, and `trails.log` stores decaying outcome marks that steer later routing. ![GitHub Repo stars](https://img.shields.io/github/stars/hooosberg/SOP.md?style=social)
 - [boxfork](https://github.com/mvplab-ai/boxfork) - Self-hosted Linux sandbox for AI agents, with file snapshots, fork and reset, and a CLI, SDKs, HTTP API and MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/mvplab-ai/boxfork?style=social)
 
+- [OAra Prometheus](https://github.com/OAraLabs/Prometheus) - MIT-licensed local-first AI agent daemon (Python) and native desktop cockpit ([Beacon](https://github.com/OAraLabs/Beacon)) supporting local inference servers (llama.cpp, Ollama, vLLM) and cloud keys, with tool-call repair/GBNF grammars, SQLite lossless context + Markdown wiki, OAuth 2.1 MCP connectors, offline sandboxed HTML artifacts, and OS-enforced approval gates. ![GitHub Repo stars](https://img.shields.io/github/stars/OAraLabs/Prometheus?style=social)
+
 ## Frameworks
 
 Quickly build and customize agents.
