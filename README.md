@@ -689,6 +689,7 @@ Able to connect LLM with the real world.
 - [Agents Finance](https://agentsfinance.io/mcp-servers-accounting-erp/) - Bilingual (EN/ES) write-ups of AI agents connected to accounting software and ERPs (Xero, QuickBooks, NetSuite, Odoo) through MCP servers, each with its source, evidence level and which tools read or write.
 - [Agent Inboxes](https://agentinboxes.dev/) - Directory of 56 email and identity tools for AI agents (agent inboxes, inbound routing, transactional APIs, self-hosted mail servers), with feature tags taken from vendor docs and a dated site check on each listing.
 - [Context Retention Under Automatic Compaction](https://agentprobe.dev/lab/context-retention-under-automatic-compaction/) - Case study tracing which facts and user requirements survived compaction during a simulated incident investigation, with recorded requests and offline replay instructions.
+- [AI Atlas 2027](https://lucky-straight.github.io/ai-atlas-2027/) - Open guide to building software with coding agents (harnesses, models, costs, sandboxes, security, on-prem), with a dated source next to each figure. In English, Italian and Spanish.
 
 ## Reference Repo
 
