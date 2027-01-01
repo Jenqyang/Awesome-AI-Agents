@@ -273,6 +273,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [Superaligned](https://github.com/superaligned-to/superaligned) - Self-hosted memory shared by Claude Code, Codex, Cursor and other coding agents, with corrections that replace an old memory and keep it in the history. ![GitHub Repo stars](https://img.shields.io/github/stars/superaligned-to/superaligned?style=social)
 - [Quiet File Team](https://github.com/pandadad0214/quiet-file-team) - MIT-licensed Bash kit that coordinates several AI agents on one shared Linux machine through a file-based task queue, handoff notes, and an early-exit check for idle routines. ![GitHub Repo stars](https://img.shields.io/github/stars/pandadad0214/quiet-file-team?style=social)
 
+- [Inite Brain](https://github.com/inite-ai/inite-brain-service) - Open-source bitemporal memory layer for LLM agents. Knowledge graph with facts/episodes/procedural tiers, hybrid retrieval, conflict resolution. MCP server, AGPL-3.0.
 ### Tools
 
 - [Holm](https://github.com/tony-sha/holm) - MIT-licensed macOS app that lets agents present diffs and screenshots in SwiftUI panels and receive selections and annotations through a local MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/tony-sha/holm?style=social)
