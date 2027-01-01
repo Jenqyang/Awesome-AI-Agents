@@ -441,6 +441,7 @@ Exploring endless possibilities with open-source agent social simulation.
 - [SOP.md](https://github.com/hooosberg/SOP.md) - MIT-licensed plain-text workflow contract, zero-dependency Python stdlib CLI/MCP server, and Agent Skill for Markdown SOP workflows: `run.yaml` resumes unfinished runs across sessions, and `trails.log` stores decaying outcome marks that steer later routing. ![GitHub Repo stars](https://img.shields.io/github/stars/hooosberg/SOP.md?style=social)
 - [boxfork](https://github.com/mvplab-ai/boxfork) - Self-hosted Linux sandbox for AI agents, with file snapshots, fork and reset, and a CLI, SDKs, HTTP API and MCP server. ![GitHub Repo stars](https://img.shields.io/github/stars/mvplab-ai/boxfork?style=social)
 
+- [claw-kit](https://github.com/chanyuenpang/claw-kit) - A better harness for beginners: plans and tasks live in the repo so coding agents (Codex, DeepSeek Harness, Claude Code and others) can resume work across sessions, with project notes and local recall search. ![GitHub Repo stars](https://img.shields.io/github/stars/chanyuenpang/claw-kit?style=social)
 ## Frameworks
 
 Quickly build and customize agents.
