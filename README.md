@@ -540,6 +540,7 @@ Quickly build and customize agents.
 
 - [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) - Self-hosted Lean 4 workbench for developing proofs with AI agents. The local CLI replays proof attempts and checks them against the original statements. ![GitHub Repo stars](https://img.shields.io/github/stars/HuggingMath/theorem-os-harness?style=social)
 - [FastAgentic](https://github.com/neul-labs/fastagentic) - Python framework that exposes agent endpoints as FastAPI routes and provides decorators for tools, resources and prompts. ![GitHub Repo stars](https://img.shields.io/github/stars/neul-labs/fastagentic?style=social)
+- [harness9](https://github.com/ZhangShenao/harness9) - MIT-licensed, local-first Go agent harness and SDK with MCP (stdio/SSE/Streamable HTTP), OpenTelemetry observability, and sandboxed tool execution. ![GitHub Repo stars](https://img.shields.io/github/stars/ZhangShenao/harness9?style=social)
 
 ## Benchmark/Evaluator
 
