@@ -545,6 +545,7 @@ Quickly build and customize agents.
 
 Benchmarks to evaluate LLM-as-Agent across a variety of environments.
 
+- [ARD & A2A Discovery Audit Action](https://github.com/ambayme-a11y/ard-a2a-github-action) - MIT-licensed zero-dependency GitHub Action and CLI that audits any domain's IETF DAWN ARD 1.0 manifest, `did:web` DID document, A2A v0.3 JSON-RPC compliance (`-32001`), and `llms.txt` endpoints in CI. ![GitHub Repo stars](https://img.shields.io/github/stars/ambayme-a11y/ard-a2a-github-action?style=social)
 - [ShardEval](https://github.com/aniketatgithub/shardeval) - Shards existing eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate. ![GitHub Repo stars](https://img.shields.io/github/stars/aniketatgithub/shardeval?style=social)
 - [Agent Retry Rodeo](https://github.com/RishabhPande/agent-retry-rodeo) - Synthetic Python recovery-testing harness that grades agent completion claims against persisted ticket state after tool failures. ![GitHub Repo stars](https://img.shields.io/github/stars/RishabhPande/agent-retry-rodeo?style=social)
 - [AgentBench](https://github.com/THUDM/AgentBench) - A Comprehensive Benchmark to Evaluate LLMs as Agents ![GitHub Repo stars](https://img.shields.io/github/stars/THUDM/AgentBench?style=social)
